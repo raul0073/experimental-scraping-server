@@ -1,0 +1,353 @@
+{
+ "floor": 0.3,
+ "n": 4,
+ "winner_assumption": {
+  "draw_mult": 1.03,
+  "fav_mult": 0.87,
+  "dog_mult": 0.92,
+  "fav_from": 0.5
+ },
+ "rules": [
+  {
+   "rule": "no gap rule (today)",
+   "cap": null,
+   "lambda": 0.0,
+   "legs": 902,
+   "landed": 0.3215,
+   "stated": 0.3183,
+   "weeks_four": 171,
+   "weeks_three": 32,
+   "mean_gap": 0.0544,
+   "closing": {
+    "roi": 0.1985,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3082,
+    "median_end": 1236.0,
+    "p10_end": 593.0,
+    "p90_end": 2029.0,
+    "p_season_up": 0.6673,
+    "p_bust": 0.003
+   },
+   "winner-like": {
+    "roi": 0.2671,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3116,
+    "median_end": 1321.0,
+    "p10_end": 659.0,
+    "p90_end": 2158.0,
+    "p_season_up": 0.7165,
+    "p_bust": 0.0008
+   }
+  },
+  {
+   "rule": "gap cap 0.12",
+   "cap": 0.12,
+   "lambda": 0.0,
+   "legs": 877,
+   "landed": 0.3284,
+   "stated": 0.3186,
+   "weeks_four": 164,
+   "weeks_three": 32,
+   "mean_gap": 0.0511,
+   "closing": {
+    "roi": 0.2567,
+    "weeks_bet": 196,
+    "weeks_profit": 0.3082,
+    "median_end": 1301.0,
+    "p10_end": 690.0,
+    "p90_end": 2072.0,
+    "p_season_up": 0.725,
+    "p_bust": 0.0005
+   },
+   "winner-like": {
+    "roi": 0.3283,
+    "weeks_bet": 196,
+    "weeks_profit": 0.3116,
+    "median_end": 1391.0,
+    "p10_end": 723.0,
+    "p90_end": 2227.0,
+    "p_season_up": 0.766,
+    "p_bust": 0.0005
+   }
+  },
+  {
+   "rule": "gap cap 0.10",
+   "cap": 0.1,
+   "lambda": 0.0,
+   "legs": 841,
+   "landed": 0.3329,
+   "stated": 0.3191,
+   "weeks_four": 150,
+   "weeks_three": 39,
+   "mean_gap": 0.0477,
+   "closing": {
+    "roi": 0.2882,
+    "weeks_bet": 189,
+    "weeks_profit": 0.2979,
+    "median_end": 1317.0,
+    "p10_end": 692.0,
+    "p90_end": 2106.0,
+    "p_season_up": 0.73,
+    "p_bust": 0.0005
+   },
+   "winner-like": {
+    "roi": 0.3605,
+    "weeks_bet": 189,
+    "weeks_profit": 0.3014,
+    "median_end": 1423.0,
+    "p10_end": 757.0,
+    "p90_end": 2273.0,
+    "p_season_up": 0.7772,
+    "p_bust": 0.0005
+   }
+  },
+  {
+   "rule": "gap cap 0.08",
+   "cap": 0.08,
+   "lambda": 0.0,
+   "legs": 753,
+   "landed": 0.34,
+   "stated": 0.3202,
+   "weeks_four": 116,
+   "weeks_three": 45,
+   "mean_gap": 0.0419,
+   "closing": {
+    "roi": 0.3663,
+    "weeks_bet": 161,
+    "weeks_profit": 0.2842,
+    "median_end": 1331.0,
+    "p10_end": 763.0,
+    "p90_end": 2162.0,
+    "p_season_up": 0.7542,
+    "p_bust": 0.0
+   },
+   "winner-like": {
+    "roi": 0.4392,
+    "weeks_bet": 161,
+    "weeks_profit": 0.2877,
+    "median_end": 1405.0,
+    "p10_end": 782.0,
+    "p90_end": 2283.0,
+    "p_season_up": 0.7857,
+    "p_bust": 0.0
+   }
+  },
+  {
+   "rule": "gap cap 0.06",
+   "cap": 0.06,
+   "lambda": 0.0,
+   "legs": 604,
+   "landed": 0.3543,
+   "stated": 0.3221,
+   "weeks_four": 72,
+   "weeks_three": 39,
+   "mean_gap": 0.0338,
+   "closing": {
+    "roi": 0.2889,
+    "weeks_bet": 111,
+    "weeks_profit": 0.2089,
+    "median_end": 1178.0,
+    "p10_end": 808.0,
+    "p90_end": 1723.0,
+    "p_season_up": 0.712,
+    "p_bust": 0.0
+   },
+   "winner-like": {
+    "roi": 0.3553,
+    "weeks_bet": 111,
+    "weeks_profit": 0.2123,
+    "median_end": 1220.0,
+    "p10_end": 831.0,
+    "p90_end": 1813.0,
+    "p_season_up": 0.748,
+    "p_bust": 0.0
+   }
+  },
+  {
+   "rule": "gap cap 0.05",
+   "cap": 0.05,
+   "lambda": 0.0,
+   "legs": 492,
+   "landed": 0.3577,
+   "stated": 0.3244,
+   "weeks_four": 49,
+   "weeks_three": 34,
+   "mean_gap": 0.0287,
+   "closing": {
+    "roi": 0.2391,
+    "weeks_bet": 83,
+    "weeks_profit": 0.1541,
+    "median_end": 1088.0,
+    "p10_end": 780.0,
+    "p90_end": 1570.0,
+    "p_season_up": 0.6302,
+    "p_bust": 0.0
+   },
+   "winner-like": {
+    "roi": 0.3011,
+    "weeks_bet": 83,
+    "weeks_profit": 0.1575,
+    "median_end": 1120.0,
+    "p10_end": 792.0,
+    "p90_end": 1631.0,
+    "p_season_up": 0.6605,
+    "p_bust": 0.0
+   }
+  },
+  {
+   "rule": "rank p(draw) - 0.25 x gap",
+   "cap": null,
+   "lambda": 0.25,
+   "legs": 902,
+   "landed": 0.3293,
+   "stated": 0.3181,
+   "weeks_four": 171,
+   "weeks_three": 32,
+   "mean_gap": 0.0515,
+   "closing": {
+    "roi": 0.2232,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3253,
+    "median_end": 1276.0,
+    "p10_end": 691.0,
+    "p90_end": 1992.0,
+    "p_season_up": 0.716,
+    "p_bust": 0.0
+   },
+   "winner-like": {
+    "roi": 0.2932,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3288,
+    "median_end": 1368.0,
+    "p10_end": 753.0,
+    "p90_end": 2159.0,
+    "p_season_up": 0.7695,
+    "p_bust": 0.0005
+   }
+  },
+  {
+   "rule": "rank p(draw) - 0.5 x gap",
+   "cap": null,
+   "lambda": 0.5,
+   "legs": 902,
+   "landed": 0.3259,
+   "stated": 0.3179,
+   "weeks_four": 171,
+   "weeks_three": 32,
+   "mean_gap": 0.0509,
+   "closing": {
+    "roi": 0.1814,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3219,
+    "median_end": 1207.0,
+    "p10_end": 642.0,
+    "p90_end": 1918.0,
+    "p_season_up": 0.668,
+    "p_bust": 0.0015
+   },
+   "winner-like": {
+    "roi": 0.2489,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3253,
+    "median_end": 1291.0,
+    "p10_end": 692.0,
+    "p90_end": 2044.0,
+    "p_season_up": 0.719,
+    "p_bust": 0.0018
+   }
+  },
+  {
+   "rule": "rank p(draw) - 1.0 x gap",
+   "cap": null,
+   "lambda": 1.0,
+   "legs": 902,
+   "landed": 0.3237,
+   "stated": 0.3177,
+   "weeks_four": 171,
+   "weeks_three": 32,
+   "mean_gap": 0.0507,
+   "closing": {
+    "roi": 0.1768,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3253,
+    "median_end": 1207.0,
+    "p10_end": 640.0,
+    "p90_end": 1915.0,
+    "p_season_up": 0.6575,
+    "p_bust": 0.0018
+   },
+   "winner-like": {
+    "roi": 0.2441,
+    "weeks_bet": 203,
+    "weeks_profit": 0.3288,
+    "median_end": 1289.0,
+    "p10_end": 701.0,
+    "p90_end": 2064.0,
+    "p_season_up": 0.7232,
+    "p_bust": 0.001
+   }
+  },
+  {
+   "rule": "gap cap 0.10 + rank -0.5 x gap",
+   "cap": 0.1,
+   "lambda": 0.5,
+   "legs": 841,
+   "landed": 0.3294,
+   "stated": 0.3188,
+   "weeks_four": 150,
+   "weeks_three": 39,
+   "mean_gap": 0.0459,
+   "closing": {
+    "roi": 0.207,
+    "weeks_bet": 189,
+    "weeks_profit": 0.3048,
+    "median_end": 1224.0,
+    "p10_end": 661.0,
+    "p90_end": 1942.0,
+    "p_season_up": 0.6825,
+    "p_bust": 0.0008
+   },
+   "winner-like": {
+    "roi": 0.2743,
+    "weeks_bet": 189,
+    "weeks_profit": 0.3082,
+    "median_end": 1324.0,
+    "p10_end": 696.0,
+    "p90_end": 2056.0,
+    "p_season_up": 0.7368,
+    "p_bust": 0.0008
+   }
+  },
+  {
+   "rule": "gap cap 0.08 + rank -0.5 x gap",
+   "cap": 0.08,
+   "lambda": 0.5,
+   "legs": 753,
+   "landed": 0.3293,
+   "stated": 0.3201,
+   "weeks_four": 116,
+   "weeks_three": 45,
+   "mean_gap": 0.0406,
+   "closing": {
+    "roi": 0.1769,
+    "weeks_bet": 161,
+    "weeks_profit": 0.2808,
+    "median_end": 1147.0,
+    "p10_end": 689.0,
+    "p90_end": 1772.0,
+    "p_season_up": 0.6518,
+    "p_bust": 0.0
+   },
+   "winner-like": {
+    "roi": 0.2382,
+    "weeks_bet": 161,
+    "weeks_profit": 0.2842,
+    "median_end": 1195.0,
+    "p10_end": 717.0,
+    "p90_end": 1877.0,
+    "p_season_up": 0.6885,
+    "p_bust": 0.0003
+   }
+  }
+ ]
+}

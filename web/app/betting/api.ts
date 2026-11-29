@@ -147,6 +147,12 @@ export type Watch = Fixture & { pick_prob: number; sheet?: Sheet | null };
 export type Pick = Watch & {
   rank: number;
   pick_type: PickType;
+  /** Draw candidates only (2026-11-29): max(P(home), P(away)) - P(draw). */
+  gap?: number;
+  /** Draw candidates only: on the ticket, or `why_not` says what cut it —
+   *  the 30% floor, a favourite at or above the gap cap, or a full ticket. */
+  ticket?: boolean;
+  why_not?: string | null;
   /** Present on a committed pick: "pending" until the fixture grades. */
   status?: "pending" | "graded";
   /** "2-1", once played. */

@@ -7,6 +7,14 @@ _Always up to date. What's done, what's in flight, what's next. Spec: `projectIn
 **LIVE, FIVE LEAGUES, 2026-09-23.** predictorous.com serves teams, players
 and managers for ENG/ESP/ITA/GER/FRA. Commit `cb9c74a` pushed.
 
+## The draw ticket has a gap cap: no leg with a favourite 8+ points above the draw (2026-11-29)
+
+**The question.** Paderborn v Schalke went on the 11-27 ticket at 32% with the home side at 42%. User: "look at the gap between the X and the 1 — we still went X."
+
+**Measured** (`scripts/experiment_draw_gap.py`, 902 top-four draw legs at the 30% floor, 1819..2526): the draw number is honest on average and wrong by shape. Gap under 2 pts landed 33% (33.5% stated); 2–5 pts 38% (32%); 5–10 pts 29% (31%); 10+ pts 25% (31%), −18% at closing. Scored with the advisor's rule over bootstrapped seasons: skipping legs with gap ≥ 0.08 lifted closing ROI +20% → +37% (Winner-like +27% → +44%), the 10th-percentile season 593 → 763, seasons up 72% → 79%; four-draw weeks fall 171 → 116 and three-draw (singles) weeks rise 32 → 45. Cap 0.10 kept more four-draw weeks for less edge; 0.06 and 0.05 lost too many weeks; re-ranking by P(draw) − λ·gap did nothing. Report in `data/reports/experiment_draw_gap.md`.
+
+**Done.** `DRAW_GAP_CAP = 0.08` in `strategy_advisor.py` beside the floor. `weekly_picks` ranks the draw pool three deep, marks each candidate with `gap`, `ticket`, `why_not` ("below the 30% floor" / "favourite N points above the draw" / "ticket full") and fills a skipped rank from below; `draw_candidates` shows eight or deeper when the ticket reached deeper. The Picks tab's candidates table gained a "Why not" column and lists the ranks off the ticket by identity rather than by count; the advisor box, the Draws note and the mandate text state both rules. Selfcheck 25/25, pytest 41, tsc/eslint clean. Booked rows are untouched: the 11-27 slip stands as placed. Preview for 12-04: Genoa–Torino, Getafe–Valencia, Augsburg–Köln, Racing–Deportivo; Strasbourg–Lorient (31%, gap 10.1) skipped.
+
 ## The Monkey shows the week it has not booked yet (2026-11-27)
 
 **Why the Monkey had no slip for 11-27.** Both ledgers (slips, gold) write their rows only inside `run_weekly` at the daily run; nothing has run since 11-24, so window 2026-11-27 is unbooked and the newest Monkey row was 11-20. That is by design (the run freezes the prices), but the tab said nothing about it.

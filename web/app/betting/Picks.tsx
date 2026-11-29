@@ -1336,10 +1336,12 @@ function FormSheet({ sheet }: { sheet?: Sheet | null }) {
   );
 }
 
-/** THE POOL THE FOUR CAME FROM. draw_candidates is the top 8: the first four
- *  are the ticket and get ledger-graded, 5-8 exist so a better-priced
- *  alternate can be swapped in by hand. Only the ones past the ticket are
- *  listed here — the first four are the section above, and printing them
+/** THE POOL THE TICKET CAME FROM. draw_candidates is the top eight by the
+ *  published draw (deeper when the ticket reached deeper). Since 2026-11-29 a
+ *  rank can be skipped: a leg under the 30% floor or with a favourite at or
+ *  above the gap cap is passed over and the next rank fills in, so the table
+ *  says why each listed game is not on the ticket. Only the ones off the
+ *  ticket are listed — the ticket is the section above, and printing them
  *  twice would make the board look twice as deep as it is. */
 function Candidates({ rows }: { rows: Pick[] }) {
   if (rows.length === 0) return null;
@@ -1354,8 +1356,9 @@ function Candidates({ rows }: { rows: Pick[] }) {
             <th className="px-2 py-2 text-left font-semibold">Kickoff</th>
             <th className="px-2 py-2 text-center font-semibold">Tier</th>
             <th className="px-2 py-2 text-right font-semibold">Draw</th>
-            <th className="py-2 pl-2 pr-3 text-right font-semibold">
-              Fair price
+            <th className="px-2 py-2 text-right font-semibold">Fair price</th>
+            <th className="py-2 pl-2 pr-3 text-left font-semibold">
+              Why not
             </th>
           </tr>
         </thead>
@@ -1379,13 +1382,16 @@ function Candidates({ rows }: { rows: Pick[] }) {
                 <td className="num px-2 py-2 text-right font-semibold">
                   {pct(p.pick_prob)}
                 </td>
-                <td className="num py-2 pl-2 pr-3 text-right">
+                <td className="num px-2 py-2 text-right">
                   {fairStr(p.pick_prob)}
+                </td>
+                <td className="py-2 pl-2 pr-3 text-[11.5px] text-ink-2">
+                  {p.why_not ?? (p.ticket ? "on the ticket" : "—")}
                 </td>
               </tr>
               {p.sheet && (
                 <tr>
-                  <td colSpan={7} className="px-3 pb-2 pt-0">
+                  <td colSpan={8} className="px-3 pb-2 pt-0">
                     <FormSheet sheet={p.sheet} />
                   </td>
                 </tr>
@@ -1784,8 +1790,9 @@ export function Picks() {
         </div>
         <p className="mt-1 text-[12.5px] leading-relaxed text-ink-2">
           The rule: draws at 30% or more, highest first, no team twice, at most
-          four. Four play שיטה 2/4. Three play as singles. Two or fewer, the pot
-          sits out.{" "}
+          four, and never a game where the favourite stands 8 points or more
+          above the draw. Four play שיטה 2/4. Three play as singles. Two or
+          fewer, the pot sits out.{" "}
           {draws.length >= 3 ? (
             <>
               This week&apos;s legs:{" "}
@@ -1848,7 +1855,7 @@ export function Picks() {
         ) : null}
         <PickGroup
           title="Draws"
-          note={`The ticket, and the only board the slip pot bets. Ranked by the published draw probability — the same number the site shows — across the five leagues, normal confidence only; an exact tie goes to the form arm's classifier. Since 27 November a leg under 30% does not make the ticket: four qualifying draws play שיטה 2/4, three play as singles, fewer sit the week out${draws.length < 4 ? ` — ${draws.length} qualify this round` : ""}.`}
+          note={`The ticket, and the only board the slip pot bets. Ranked by the published draw probability — the same number the site shows — across the five leagues, normal confidence only; an exact tie goes to the form arm's classifier. Since 27 November a leg under 30% does not make the ticket, and since 29 November neither does a game whose favourite stands 8 points or more above the draw (those landed 25% against 31% stated over eight seasons; close games 36-38%): four qualifying draws play שיטה 2/4, three play as singles, fewer sit the week out${draws.length < 4 ? ` — ${draws.length} qualify this round` : ""}.`}
           picks={draws}
           book={{ defaultK: 2, store: `betting.book.${w.booked ?? w.window?.start}.draws` }}
         />
@@ -1869,9 +1876,13 @@ export function Picks() {
       {candidates.length > draws.length && (
         <Section
           title="The pool the four came from"
-          lede="Ranks past the ticket. The first four are committed and ledger-graded; these are here so a better-priced alternate can be swapped in by hand."
+          lede="The ranks that did not make the ticket, and why: the floor, the gap cap, or a full ticket. The ticket is committed and ledger-graded; these are here so a better-priced alternate can be swapped in by hand."
         >
-          <Candidates rows={candidates.slice(draws.length)} />
+          <Candidates
+            rows={candidates.filter(
+              (c) => !draws.some((d) => fixtureKey(d) === fixtureKey(c)),
+            )}
+          />
         </Section>
       )}
 

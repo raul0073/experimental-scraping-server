@@ -105,6 +105,21 @@ def _ge(d: List[float], k: int) -> float:
 # the week out. The ranked catalog stays visible as the alternatives.
 DRAW_FLOOR = 0.30
 
+# THE GAP CAP (user, 2026-11-29: "look at the gap between the X and the 1 -
+# we still went X", Paderborn v Schalke at 42/32/27). scripts/
+# experiment_draw_gap.py, 902 top-four draw legs at the floor, 1819..2526:
+# the model's draw number is honest on average and wrong by SHAPE. Legs
+# whose favourite led the draw by under 5 points landed 36-38% against 32%
+# stated; 5-10 points landed 29% against 31%; 10 points or more landed 25%
+# against 31% and lost 18% at closing prices. Skipping legs with a gap of
+# 0.08 or more lifted the advisor's rule from +20% to +37% at closing
+# (+27% to +44% Winner-like), the one-in-ten bad season from ~590 to ~760,
+# seasons up from 72% to 79%; it also turns a third of the four-draw weeks
+# into three-draw (singles) weeks. 0.10 kept more four-draw weeks for less
+# edge; 0.06 and under threw away too many weeks. The gap is
+# max(P(home), P(away)) - P(draw) on the published triplet.
+DRAW_GAP_CAP = 0.08
+
 
 def advise(weekly: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     draws = weekly.get("draw_picks") or []
@@ -335,7 +350,8 @@ def advise(weekly: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     # median season and the floored singles the best worst case.
     want = "שיטה 2/4" if len(draws) >= 4 else "סינגלים"
     slip = next((c for c in candidates if c["title_he"] == want), candidates[0])
-    slip["mandate"] = (f"floor {DRAW_FLOOR:.0%}: {len(draws)} draws qualify -> {want}"
+    slip["mandate"] = (f"floor {DRAW_FLOOR:.0%}, gap under {DRAW_GAP_CAP:.0%}: "
+                       f"{len(draws)} draws qualify -> {want}"
                        if len(draws) >= 3 else None)
     slip["ranked_on"] = "p_profit"
     slip["alternatives"] = [
@@ -346,13 +362,16 @@ def advise(weekly: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     lines = []
     lines.append(f"The draw board is {board} this week (top-4 average "
                  f"{board_avg:.1%} against a ~32% ceiling).")
-    lines.append(f"FLOOR: only draws at {DRAW_FLOOR:.0%} or more make the ticket; "
+    lines.append(f"FLOOR AND GAP: a draw makes the ticket at {DRAW_FLOOR:.0%} or more, "
+                 f"and only when the favourite stands under {DRAW_GAP_CAP:.0%} above it; "
                  f"{len(draws)} qualify this round, so the shape is {slip['title_he']} "
                  f"({slip['p_profit']:.0%} profit-weeks). Four qualifying draws play "
                  f"שיטה 2/4, three play as singles, fewer sit the week out. Measured "
-                 f"on eight seasons: legs under 30% landed 24%, the floored 2/4 ran "
-                 f"+25% at closing prices with six seasons of eight up. Pure-favorite "
-                 f"forms stay off this slip: at Winner's prices every one of them loses.")
+                 f"on eight seasons: legs under 30% landed 24%; legs with a clear "
+                 f"favourite (gap 10+ points) landed 25% against 31% stated while "
+                 f"close games landed 36-38%; with both rules the 2/4 ran +37% at "
+                 f"closing prices, 79% of seasons up. Pure-favorite forms stay off "
+                 f"this slip: at Winner's prices every one of them loses.")
     if banker:
         lines.append(
             f"Bankers ({', '.join(f'{b['team']} {b['prob']:.0%}' for b in bankers)}) "

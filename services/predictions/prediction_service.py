@@ -511,9 +511,9 @@ class PredictionService:
         # number go to the form arm's classifier - the ticket's ranking until
         # today, so a tie is settled by the second-best evidence and the
         # ordering stays continuous with every slip booked before.
-        draw_candidates = pick(DRAW_LEAGUES, lambda p: p["probabilities"]["draw"],
-                               N_DRAWS * 2, "draw",
-                               tiebreak=lambda p: p.get("p_draw_classifier") or 0.0)
+        draw_pool = pick(DRAW_LEAGUES, lambda p: p["probabilities"]["draw"],
+                         N_DRAWS * 3, "draw",
+                         tiebreak=lambda p: p.get("p_draw_classifier") or 0.0)
         # THE FLOOR (user decision 2026-11-27, scripts/experiment_strategies.py):
         # a draw leg below 30% stated is not on the ticket. Among the top-four
         # draw picks over eight seasons, legs stated 28-30% landed 24% while
@@ -522,8 +522,31 @@ class PredictionService:
         # of eight up. The ticket is whatever qualifies, up to N_DRAWS; the
         # advisor plays 2/4 on four, singles on three, and sits out under
         # three. The eight candidates stay on the board regardless.
-        from services.predictions.strategy_advisor import DRAW_FLOOR
-        draw_picks = [p for p in draw_candidates if p["pick_prob"] >= DRAW_FLOOR][:N_DRAWS]
+        # THE GAP CAP (user, 2026-11-29; scripts/experiment_draw_gap.py): a
+        # draw whose favourite stands DRAW_GAP_CAP or more above it is skipped
+        # - those legs landed 25% against 31% stated over eight seasons, the
+        # close games 36-38%. The pool is ranked three deep so a skipped rank
+        # can be filled from below; every candidate says whether it made the
+        # ticket and, if not, why, so the board can show the cut.
+        from services.predictions.strategy_advisor import DRAW_FLOOR, DRAW_GAP_CAP
+        draw_picks = []
+        for p in draw_pool:
+            pr = p["probabilities"]
+            p["gap"] = round(max(pr["home"], pr["away"]) - pr["draw"], 4)
+            if p["pick_prob"] < DRAW_FLOOR:
+                p["why_not"] = f"below the {DRAW_FLOOR:.0%} floor"
+            elif p["gap"] >= DRAW_GAP_CAP:
+                p["why_not"] = (f"favourite {p['gap'] * 100:.1f} points above the draw "
+                                f"(cap {DRAW_GAP_CAP * 100:.0f})")
+            elif len(draw_picks) >= N_DRAWS:
+                p["why_not"] = "ticket full"
+            else:
+                p["why_not"] = None
+                draw_picks.append(p)
+            p["ticket"] = p["why_not"] is None
+        # the board shows eight, or deeper when the ticket reached deeper
+        last = max((i for i, p in enumerate(draw_pool) if p["ticket"]), default=-1)
+        draw_candidates = draw_pool[:max(N_DRAWS * 2, last + 1)]
         home_picks = pick(HOME_LEAGUES, lambda p: p["probabilities"]["home"],
                           N_HOME, "home")
         away_picks = pick(AWAY_LEAGUES, lambda p: p["probabilities"]["away"],
