@@ -7,6 +7,18 @@ _Always up to date. What's done, what's in flight, what's next. Spec: `projectIn
 **LIVE, FIVE LEAGUES, 2026-09-23.** predictorous.com serves teams, players
 and managers for ENG/ESP/ITA/GER/FRA. Commit `cb9c74a` pushed.
 
+## The gap stays a filter: moving it into the draw number fails out of sample (2026-11-30)
+
+**The question.** Should the gap correction live inside the published draw probability (one honest number everywhere, no ticket rule) rather than as the 8-point filter after the predictor?
+
+**The test** (`scripts/experiment_draw_gap_model.py`): for each season 2122..2526, fit on every earlier season, score on that season alone. Correction = logit(p_draw) + a + b·gap_home + c·gap_away, home/away renormalised, three parameters by maximum likelihood; Dirichlet recalibration as the no-gap baseline; scored on log loss, draw Brier, landed-vs-stated by gap bucket, draw-call precision, and the advisor's money.
+
+**Result: it fails.** Pooled over the five test seasons the gap-corrected number has a slightly worse log loss than raw (0.98479 vs 0.98423) and does not repair the shape (≥12-point legs still land 24% against 31% stated). The fitted shift is tiny (b ≈ −0.1 to −0.3 per unit gap: three hundredths of a logit at a 10-point gap). Money, advisor's rule at closing, five test seasons summed: raw + filter (today) +1,816, 5/5 seasons up, worst +17; gap-corrected number with no filter +475, 3/5 up, worst −582; recalibrated +754. Winner-like: +2,225 vs +1,069. Report in `data/reports/experiment_draw_gap_model.md`.
+
+**Why.** Across all 11,311 fixtures the draw number is calibrated, so a likelihood fit finds almost nothing to correct. The miscalibration lives only among the games that reach the top of the draw ranking: a game ranked top-four for the draw with a 10-point favourite got there because the draw was over-estimated for it, a winner's-curse of ranking. A filter on the ranking is the right tool for a ranking artefact; the probability itself is not wrong for the population. Decision: the filter stays, the number is untouched, the plan to retire the filter is dropped.
+
+**Daily published** 2026-11-30 (`60a8a00`, 81 min): 11-27 graded, slip 0/4 (Paderborn 8-1), gold 4-fold 3/4 (Bayern 0-0 at Hamburg), nothing booked for 12-04 yet.
+
 ## The draw ticket has a gap cap: no leg with a favourite 8+ points above the draw (2026-11-29)
 
 **The question.** Paderborn v Schalke went on the 11-27 ticket at 32% with the home side at 42%. User: "look at the gap between the X and the 1 — we still went X."

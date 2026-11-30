@@ -1,0 +1,1581 @@
+{
+ "test_seasons": [
+  "2122",
+  "2223",
+  "2324",
+  "2425",
+  "2526"
+ ],
+ "floor": 0.3,
+ "cap": 0.08,
+ "winner_assumption": {
+  "draw_mult": 1.03,
+  "fav_mult": 0.87,
+  "dog_mult": 0.92,
+  "fav_from": 0.5
+ },
+ "summary": {
+  "raw": {
+   "logloss": 0.98423,
+   "draw_brier": 0.18843,
+   "accuracy": 0.5291,
+   "draw_calls": 19,
+   "draw_call_precision": 0.2631,
+   "buckets": {
+    "<5pt": {
+     "n": 319,
+     "stated": 0.3217,
+     "landed": 0.3699
+    },
+    "5-8pt": {
+     "n": 296,
+     "stated": 0.3108,
+     "landed": 0.25
+    },
+    "8-12pt": {
+     "n": 255,
+     "stated": 0.3073,
+     "landed": 0.2902
+    },
+    ">=12pt": {
+     "n": 87,
+     "stated": 0.3051,
+     "landed": 0.2299
+    }
+   }
+  },
+  "recal": {
+   "logloss": 0.98169,
+   "draw_brier": 0.18841,
+   "accuracy": 0.5269,
+   "draw_calls": 3,
+   "draw_call_precision": 0.6667,
+   "buckets": {
+    "<5pt": {
+     "n": 349,
+     "stated": 0.3199,
+     "landed": 0.3152
+    },
+    "5-8pt": {
+     "n": 376,
+     "stated": 0.3119,
+     "landed": 0.2925
+    },
+    "8-12pt": {
+     "n": 354,
+     "stated": 0.3086,
+     "landed": 0.2825
+    },
+    ">=12pt": {
+     "n": 124,
+     "stated": 0.3049,
+     "landed": 0.2823
+    }
+   }
+  },
+  "gap": {
+   "logloss": 0.98479,
+   "draw_brier": 0.18861,
+   "accuracy": 0.5288,
+   "draw_calls": 114,
+   "draw_call_precision": 0.3246,
+   "buckets": {
+    "<5pt": {
+     "n": 487,
+     "stated": 0.3272,
+     "landed": 0.3183
+    },
+    "5-8pt": {
+     "n": 350,
+     "stated": 0.3148,
+     "landed": 0.2686
+    },
+    "8-12pt": {
+     "n": 327,
+     "stated": 0.3114,
+     "landed": 0.2906
+    },
+    ">=12pt": {
+     "n": 138,
+     "stated": 0.3066,
+     "landed": 0.2391
+    }
+   }
+  },
+  "recal+gap": {
+   "logloss": 0.98197,
+   "draw_brier": 0.18849,
+   "accuracy": 0.5267,
+   "draw_calls": 9,
+   "draw_call_precision": 0.3333,
+   "buckets": {
+    "<5pt": {
+     "n": 430,
+     "stated": 0.3225,
+     "landed": 0.3163
+    },
+    "5-8pt": {
+     "n": 408,
+     "stated": 0.3132,
+     "landed": 0.3064
+    },
+    "8-12pt": {
+     "n": 374,
+     "stated": 0.3096,
+     "landed": 0.2861
+    },
+    ">=12pt": {
+     "n": 139,
+     "stated": 0.3055,
+     "landed": 0.2662
+    }
+   }
+  }
+ },
+ "money": {
+  "closing": {
+   "raw + filter (today)": {
+    "pnl": 1816.0,
+    "seasons_up": 5,
+    "worst": 17.0,
+    "weeks_24": 69,
+    "weeks_singles": 28,
+    "legs_landed": 0.3451
+   },
+   "raw, no filter": {
+    "pnl": 1393.0,
+    "seasons_up": 4,
+    "worst": -6.0,
+    "weeks_24": 101,
+    "weeks_singles": 22,
+    "legs_landed": 0.3219
+   },
+   "recal, no filter": {
+    "pnl": 754.0,
+    "seasons_up": 3,
+    "worst": -593.0,
+    "weeks_24": 121,
+    "weeks_singles": 32,
+    "legs_landed": 0.3061
+   },
+   "recal + filter": {
+    "pnl": 998.0,
+    "seasons_up": 4,
+    "worst": -346.0,
+    "weeks_24": 81,
+    "weeks_singles": 35,
+    "legs_landed": 0.3272
+   },
+   "gap, no filter": {
+    "pnl": 475.0,
+    "seasons_up": 3,
+    "worst": -582.0,
+    "weeks_24": 139,
+    "weeks_singles": 23,
+    "legs_landed": 0.3
+   },
+   "gap + filter": {
+    "pnl": 1227.0,
+    "seasons_up": 4,
+    "worst": -195.0,
+    "weeks_24": 109,
+    "weeks_singles": 28,
+    "legs_landed": 0.313
+   },
+   "recal+gap, no filter": {
+    "pnl": 138.0,
+    "seasons_up": 3,
+    "worst": -822.0,
+    "weeks_24": 141,
+    "weeks_singles": 23,
+    "legs_landed": 0.2971
+   },
+   "recal+gap + filter": {
+    "pnl": 1113.0,
+    "seasons_up": 3,
+    "worst": -563.0,
+    "weeks_24": 103,
+    "weeks_singles": 25,
+    "legs_landed": 0.3137
+   }
+  },
+  "winner-like": {
+   "raw + filter (today)": {
+    "pnl": 2225.0,
+    "seasons_up": 5,
+    "worst": 74.0,
+    "weeks_24": 69,
+    "weeks_singles": 28,
+    "legs_landed": 0.3451
+   },
+   "raw, no filter": {
+    "pnl": 1889.0,
+    "seasons_up": 5,
+    "worst": 93.0,
+    "weeks_24": 101,
+    "weeks_singles": 22,
+    "legs_landed": 0.3219
+   },
+   "recal, no filter": {
+    "pnl": 1314.0,
+    "seasons_up": 4,
+    "worst": -502.0,
+    "weeks_24": 121,
+    "weeks_singles": 32,
+    "legs_landed": 0.3061
+   },
+   "recal + filter": {
+    "pnl": 1411.0,
+    "seasons_up": 4,
+    "worst": -288.0,
+    "weeks_24": 81,
+    "weeks_singles": 35,
+    "legs_landed": 0.3272
+   },
+   "gap, no filter": {
+    "pnl": 1069.0,
+    "seasons_up": 3,
+    "worst": -485.0,
+    "weeks_24": 139,
+    "weeks_singles": 23,
+    "legs_landed": 0.3
+   },
+   "gap + filter": {
+    "pnl": 1753.0,
+    "seasons_up": 4,
+    "worst": -95.0,
+    "weeks_24": 109,
+    "weeks_singles": 28,
+    "legs_landed": 0.313
+   },
+   "recal+gap, no filter": {
+    "pnl": 717.0,
+    "seasons_up": 3,
+    "worst": -741.0,
+    "weeks_24": 141,
+    "weeks_singles": 23,
+    "legs_landed": 0.2971
+   },
+   "recal+gap + filter": {
+    "pnl": 1606.0,
+    "seasons_up": 3,
+    "worst": -512.0,
+    "weeks_24": 103,
+    "weeks_singles": 25,
+    "legs_landed": 0.3137
+   }
+  }
+ },
+ "per_season": [
+  {
+   "season": "2122",
+   "n": 1415,
+   "fit": {
+    "gap": [
+     0.0978,
+     -0.3131,
+     -1.0814
+    ],
+    "recal+gap": [
+     0.0433,
+     -0.1324,
+     -0.2624
+    ]
+   },
+   "raw": {
+    "logloss": 0.98682,
+    "draw_brier": 0.18776,
+    "calls": {
+     "accuracy": 0.5251,
+     "draw_calls": 8,
+     "draw_call_precision": 0.25,
+     "draws_in_zone_31": 93
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 48,
+      "stated": 0.3229,
+      "landed": 0.3542
+     },
+     "5-8pt": {
+      "n": 57,
+      "stated": 0.3114,
+      "landed": 0.2807
+     },
+     "8-12pt": {
+      "n": 52,
+      "stated": 0.3079,
+      "landed": 0.2692
+     },
+     ">=12pt": {
+      "n": 16,
+      "stated": 0.3045,
+      "landed": 0.3125
+     }
+    }
+   },
+   "recal": {
+    "logloss": 0.98669,
+    "draw_brier": 0.18781,
+    "calls": {
+     "accuracy": 0.5159,
+     "draw_calls": 1,
+     "draw_call_precision": 1.0,
+     "draws_in_zone_31": 107
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 62,
+      "stated": 0.3185,
+      "landed": 0.3387
+     },
+     "5-8pt": {
+      "n": 65,
+      "stated": 0.3129,
+      "landed": 0.3846
+     },
+     "8-12pt": {
+      "n": 56,
+      "stated": 0.3076,
+      "landed": 0.2857
+     },
+     ">=12pt": {
+      "n": 19,
+      "stated": 0.3047,
+      "landed": 0.3158
+     }
+    }
+   },
+   "gap": {
+    "logloss": 0.98768,
+    "draw_brier": 0.188,
+    "calls": {
+     "accuracy": 0.5265,
+     "draw_calls": 29,
+     "draw_call_precision": 0.4138,
+     "draws_in_zone_31": 179
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 79,
+      "stated": 0.3271,
+      "landed": 0.3038
+     },
+     "5-8pt": {
+      "n": 70,
+      "stated": 0.3152,
+      "landed": 0.2286
+     },
+     "8-12pt": {
+      "n": 61,
+      "stated": 0.3106,
+      "landed": 0.3443
+     },
+     ">=12pt": {
+      "n": 18,
+      "stated": 0.3065,
+      "landed": 0.3333
+     }
+    }
+   },
+   "recal+gap": {
+    "logloss": 0.9871,
+    "draw_brier": 0.18789,
+    "calls": {
+     "accuracy": 0.5159,
+     "draw_calls": 3,
+     "draw_call_precision": 0.6667,
+     "draws_in_zone_31": 164
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 92,
+      "stated": 0.3236,
+      "landed": 0.3152
+     },
+     "5-8pt": {
+      "n": 76,
+      "stated": 0.3134,
+      "landed": 0.4211
+     },
+     "8-12pt": {
+      "n": 59,
+      "stated": 0.3087,
+      "landed": 0.2712
+     },
+     ">=12pt": {
+      "n": 23,
+      "stated": 0.3059,
+      "landed": 0.3043
+     }
+    }
+   },
+   "money": {
+    "closing": {
+     "raw + filter (today)": {
+      "pnl": 17.0,
+      "weeks_24": 13,
+      "weeks_singles": 4,
+      "legs": 64,
+      "legs_landed": 0.3125
+     },
+     "raw, no filter": {
+      "pnl": 238.0,
+      "weeks_24": 18,
+      "weeks_singles": 5,
+      "legs": 87,
+      "legs_landed": 0.3563
+     },
+     "recal, no filter": {
+      "pnl": 914.0,
+      "weeks_24": 20,
+      "weeks_singles": 6,
+      "legs": 98,
+      "legs_landed": 0.3571
+     },
+     "recal + filter": {
+      "pnl": 641.0,
+      "weeks_24": 12,
+      "weeks_singles": 8,
+      "legs": 72,
+      "legs_landed": 0.4028
+     },
+     "gap, no filter": {
+      "pnl": 830.0,
+      "weeks_24": 27,
+      "weeks_singles": 4,
+      "legs": 120,
+      "legs_landed": 0.35
+     },
+     "gap + filter": {
+      "pnl": 220.0,
+      "weeks_24": 21,
+      "weeks_singles": 6,
+      "legs": 102,
+      "legs_landed": 0.3333
+     },
+     "recal+gap, no filter": {
+      "pnl": 857.0,
+      "weeks_24": 27,
+      "weeks_singles": 4,
+      "legs": 120,
+      "legs_landed": 0.35
+     },
+     "recal+gap + filter": {
+      "pnl": 1488.0,
+      "weeks_24": 20,
+      "weeks_singles": 5,
+      "legs": 95,
+      "legs_landed": 0.4105
+     }
+    },
+    "winner-like": {
+     "raw + filter (today)": {
+      "pnl": 74.0,
+      "weeks_24": 13,
+      "weeks_singles": 4,
+      "legs": 64,
+      "legs_landed": 0.3125
+     },
+     "raw, no filter": {
+      "pnl": 319.0,
+      "weeks_24": 18,
+      "weeks_singles": 5,
+      "legs": 87,
+      "legs_landed": 0.3563
+     },
+     "recal, no filter": {
+      "pnl": 1054.0,
+      "weeks_24": 20,
+      "weeks_singles": 6,
+      "legs": 98,
+      "legs_landed": 0.3571
+     },
+     "recal + filter": {
+      "pnl": 730.0,
+      "weeks_24": 12,
+      "weeks_singles": 8,
+      "legs": 72,
+      "legs_landed": 0.4028
+     },
+     "gap, no filter": {
+      "pnl": 992.0,
+      "weeks_24": 27,
+      "weeks_singles": 4,
+      "legs": 120,
+      "legs_landed": 0.35
+     },
+     "gap + filter": {
+      "pnl": 319.0,
+      "weeks_24": 21,
+      "weeks_singles": 6,
+      "legs": 102,
+      "legs_landed": 0.3333
+     },
+     "recal+gap, no filter": {
+      "pnl": 1020.0,
+      "weeks_24": 27,
+      "weeks_singles": 4,
+      "legs": 120,
+      "legs_landed": 0.35
+     },
+     "recal+gap + filter": {
+      "pnl": 1662.0,
+      "weeks_24": 20,
+      "weeks_singles": 5,
+      "legs": 95,
+      "legs_landed": 0.4105
+     }
+    }
+   }
+  },
+  {
+   "season": "2223",
+   "n": 1413,
+   "fit": {
+    "gap": [
+     0.1099,
+     -0.3402,
+     -0.8446
+    ],
+    "recal+gap": [
+     0.0346,
+     -0.1079,
+     -0.2119
+    ]
+   },
+   "raw": {
+    "logloss": 0.98807,
+    "draw_brier": 0.18247,
+    "calls": {
+     "accuracy": 0.5244,
+     "draw_calls": 3,
+     "draw_call_precision": 0.0,
+     "draws_in_zone_31": 89
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 57,
+      "stated": 0.32,
+      "landed": 0.3684
+     },
+     "5-8pt": {
+      "n": 58,
+      "stated": 0.31,
+      "landed": 0.2069
+     },
+     "8-12pt": {
+      "n": 43,
+      "stated": 0.3062,
+      "landed": 0.2558
+     },
+     ">=12pt": {
+      "n": 10,
+      "stated": 0.3061,
+      "landed": 0.3
+     }
+    }
+   },
+   "recal": {
+    "logloss": 0.99167,
+    "draw_brier": 0.18274,
+    "calls": {
+     "accuracy": 0.5209,
+     "draw_calls": 1,
+     "draw_call_precision": 0.0,
+     "draws_in_zone_31": 131
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 63,
+      "stated": 0.3208,
+      "landed": 0.2381
+     },
+     "5-8pt": {
+      "n": 74,
+      "stated": 0.3126,
+      "landed": 0.2838
+     },
+     "8-12pt": {
+      "n": 65,
+      "stated": 0.3091,
+      "landed": 0.2615
+     },
+     ">=12pt": {
+      "n": 20,
+      "stated": 0.3049,
+      "landed": 0.4
+     }
+    }
+   },
+   "gap": {
+    "logloss": 0.99003,
+    "draw_brier": 0.18315,
+    "calls": {
+     "accuracy": 0.5251,
+     "draw_calls": 24,
+     "draw_call_precision": 0.25,
+     "draws_in_zone_31": 184
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 99,
+      "stated": 0.3284,
+      "landed": 0.2828
+     },
+     "5-8pt": {
+      "n": 62,
+      "stated": 0.3145,
+      "landed": 0.2742
+     },
+     "8-12pt": {
+      "n": 56,
+      "stated": 0.3107,
+      "landed": 0.2679
+     },
+     ">=12pt": {
+      "n": 18,
+      "stated": 0.3074,
+      "landed": 0.3333
+     }
+    }
+   },
+   "recal+gap": {
+    "logloss": 0.99249,
+    "draw_brier": 0.18301,
+    "calls": {
+     "accuracy": 0.5209,
+     "draw_calls": 4,
+     "draw_call_precision": 0.0,
+     "draws_in_zone_31": 174
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 84,
+      "stated": 0.3237,
+      "landed": 0.2976
+     },
+     "5-8pt": {
+      "n": 77,
+      "stated": 0.3146,
+      "landed": 0.2338
+     },
+     "8-12pt": {
+      "n": 64,
+      "stated": 0.3114,
+      "landed": 0.2812
+     },
+     ">=12pt": {
+      "n": 22,
+      "stated": 0.3055,
+      "landed": 0.3182
+     }
+    }
+   },
+   "money": {
+    "closing": {
+     "raw + filter (today)": {
+      "pnl": 178.0,
+      "weeks_24": 14,
+      "weeks_singles": 7,
+      "legs": 77,
+      "legs_landed": 0.2468
+     },
+     "raw, no filter": {
+      "pnl": 116.0,
+      "weeks_24": 21,
+      "weeks_singles": 3,
+      "legs": 93,
+      "legs_landed": 0.2581
+     },
+     "recal, no filter": {
+      "pnl": 356.0,
+      "weeks_24": 24,
+      "weeks_singles": 6,
+      "legs": 114,
+      "legs_landed": 0.2807
+     },
+     "recal + filter": {
+      "pnl": -346.0,
+      "weeks_24": 17,
+      "weeks_singles": 6,
+      "legs": 86,
+      "legs_landed": 0.2209
+     },
+     "gap, no filter": {
+      "pnl": 236.0,
+      "weeks_24": 28,
+      "weeks_singles": 3,
+      "legs": 121,
+      "legs_landed": 0.2727
+     },
+     "gap + filter": {
+      "pnl": 213.0,
+      "weeks_24": 22,
+      "weeks_singles": 5,
+      "legs": 103,
+      "legs_landed": 0.2621
+     },
+     "recal+gap, no filter": {
+      "pnl": 239.0,
+      "weeks_24": 28,
+      "weeks_singles": 3,
+      "legs": 121,
+      "legs_landed": 0.2645
+     },
+     "recal+gap + filter": {
+      "pnl": -563.0,
+      "weeks_24": 21,
+      "weeks_singles": 4,
+      "legs": 96,
+      "legs_landed": 0.2188
+     }
+    },
+    "winner-like": {
+     "raw + filter (today)": {
+      "pnl": 257.0,
+      "weeks_24": 14,
+      "weeks_singles": 7,
+      "legs": 77,
+      "legs_landed": 0.2468
+     },
+     "raw, no filter": {
+      "pnl": 210.0,
+      "weeks_24": 21,
+      "weeks_singles": 3,
+      "legs": 93,
+      "legs_landed": 0.2581
+     },
+     "recal, no filter": {
+      "pnl": 480.0,
+      "weeks_24": 24,
+      "weeks_singles": 6,
+      "legs": 114,
+      "legs_landed": 0.2807
+     },
+     "recal + filter": {
+      "pnl": -288.0,
+      "weeks_24": 17,
+      "weeks_singles": 6,
+      "legs": 86,
+      "legs_landed": 0.2209
+     },
+     "gap, no filter": {
+      "pnl": 358.0,
+      "weeks_24": 28,
+      "weeks_singles": 3,
+      "legs": 121,
+      "legs_landed": 0.2727
+     },
+     "gap + filter": {
+      "pnl": 321.0,
+      "weeks_24": 22,
+      "weeks_singles": 5,
+      "legs": 103,
+      "legs_landed": 0.2621
+     },
+     "recal+gap, no filter": {
+      "pnl": 361.0,
+      "weeks_24": 28,
+      "weeks_singles": 3,
+      "legs": 121,
+      "legs_landed": 0.2645
+     },
+     "recal+gap + filter": {
+      "pnl": -512.0,
+      "weeks_24": 21,
+      "weeks_singles": 4,
+      "legs": 96,
+      "legs_landed": 0.2188
+     }
+    }
+   }
+  },
+  {
+   "season": "2324",
+   "n": 1413,
+   "fit": {
+    "gap": [
+     0.0539,
+     -0.1342,
+     -0.5043
+    ],
+    "recal+gap": [
+     0.021,
+     -0.0554,
+     -0.1457
+    ]
+   },
+   "raw": {
+    "logloss": 0.96993,
+    "draw_brier": 0.19305,
+    "calls": {
+     "accuracy": 0.5407,
+     "draw_calls": 0,
+     "draw_call_precision": null,
+     "draws_in_zone_31": 62
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 36,
+      "stated": 0.322,
+      "landed": 0.4167
+     },
+     "5-8pt": {
+      "n": 42,
+      "stated": 0.3109,
+      "landed": 0.3333
+     },
+     "8-12pt": {
+      "n": 34,
+      "stated": 0.3073,
+      "landed": 0.3235
+     },
+     ">=12pt": {
+      "n": 15,
+      "stated": 0.3062,
+      "landed": 0.0667
+     }
+    }
+   },
+   "recal": {
+    "logloss": 0.96281,
+    "draw_brier": 0.19258,
+    "calls": {
+     "accuracy": 0.5442,
+     "draw_calls": 0,
+     "draw_call_precision": null,
+     "draws_in_zone_31": 56
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 29,
+      "stated": 0.316,
+      "landed": 0.4138
+     },
+     "5-8pt": {
+      "n": 54,
+      "stated": 0.3077,
+      "landed": 0.2407
+     },
+     "8-12pt": {
+      "n": 44,
+      "stated": 0.3075,
+      "landed": 0.2955
+     },
+     ">=12pt": {
+      "n": 16,
+      "stated": 0.3047,
+      "landed": 0.1875
+     }
+    }
+   },
+   "gap": {
+    "logloss": 0.96931,
+    "draw_brier": 0.19282,
+    "calls": {
+     "accuracy": 0.5407,
+     "draw_calls": 5,
+     "draw_call_precision": 0.4,
+     "draws_in_zone_31": 108
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 60,
+      "stated": 0.3234,
+      "landed": 0.3833
+     },
+     "5-8pt": {
+      "n": 48,
+      "stated": 0.3123,
+      "landed": 0.2083
+     },
+     "8-12pt": {
+      "n": 40,
+      "stated": 0.3117,
+      "landed": 0.3
+     },
+     ">=12pt": {
+      "n": 23,
+      "stated": 0.3059,
+      "landed": 0.1304
+     }
+    }
+   },
+   "recal+gap": {
+    "logloss": 0.96266,
+    "draw_brier": 0.19252,
+    "calls": {
+     "accuracy": 0.5442,
+     "draw_calls": 0,
+     "draw_call_precision": null,
+     "draws_in_zone_31": 75
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 39,
+      "stated": 0.3171,
+      "landed": 0.3333
+     },
+     "5-8pt": {
+      "n": 54,
+      "stated": 0.3099,
+      "landed": 0.3148
+     },
+     "8-12pt": {
+      "n": 60,
+      "stated": 0.3081,
+      "landed": 0.3167
+     },
+     ">=12pt": {
+      "n": 14,
+      "stated": 0.3045,
+      "landed": 0.1429
+     }
+    }
+   },
+   "money": {
+    "closing": {
+     "raw + filter (today)": {
+      "pnl": 776.0,
+      "weeks_24": 5,
+      "weeks_singles": 6,
+      "legs": 38,
+      "legs_landed": 0.4737
+     },
+     "raw, no filter": {
+      "pnl": 412.0,
+      "weeks_24": 13,
+      "weeks_singles": 5,
+      "legs": 67,
+      "legs_landed": 0.3134
+     },
+     "recal, no filter": {
+      "pnl": -57.0,
+      "weeks_24": 13,
+      "weeks_singles": 13,
+      "legs": 91,
+      "legs_landed": 0.2637
+     },
+     "recal + filter": {
+      "pnl": 366.0,
+      "weeks_24": 6,
+      "weeks_singles": 6,
+      "legs": 42,
+      "legs_landed": 0.3571
+     },
+     "gap, no filter": {
+      "pnl": 138.0,
+      "weeks_24": 17,
+      "weeks_singles": 11,
+      "legs": 101,
+      "legs_landed": 0.2772
+     },
+     "gap + filter": {
+      "pnl": 755.0,
+      "weeks_24": 11,
+      "weeks_singles": 8,
+      "legs": 68,
+      "legs_landed": 0.3382
+     },
+     "recal+gap, no filter": {
+      "pnl": -190.0,
+      "weeks_24": 18,
+      "weeks_singles": 11,
+      "legs": 105,
+      "legs_landed": 0.2571
+     },
+     "recal+gap + filter": {
+      "pnl": 235.0,
+      "weeks_24": 9,
+      "weeks_singles": 5,
+      "legs": 51,
+      "legs_landed": 0.2941
+     }
+    },
+    "winner-like": {
+     "raw + filter (today)": {
+      "pnl": 843.0,
+      "weeks_24": 5,
+      "weeks_singles": 6,
+      "legs": 38,
+      "legs_landed": 0.4737
+     },
+     "raw, no filter": {
+      "pnl": 498.0,
+      "weeks_24": 13,
+      "weeks_singles": 5,
+      "legs": 67,
+      "legs_landed": 0.3134
+     },
+     "recal, no filter": {
+      "pnl": 20.0,
+      "weeks_24": 13,
+      "weeks_singles": 13,
+      "legs": 91,
+      "legs_landed": 0.2637
+     },
+     "recal + filter": {
+      "pnl": 417.0,
+      "weeks_24": 6,
+      "weeks_singles": 6,
+      "legs": 42,
+      "legs_landed": 0.3571
+     },
+     "gap, no filter": {
+      "pnl": 239.0,
+      "weeks_24": 17,
+      "weeks_singles": 11,
+      "legs": 101,
+      "legs_landed": 0.2772
+     },
+     "gap + filter": {
+      "pnl": 852.0,
+      "weeks_24": 11,
+      "weeks_singles": 8,
+      "legs": 68,
+      "legs_landed": 0.3382
+     },
+     "recal+gap, no filter": {
+      "pnl": -108.0,
+      "weeks_24": 18,
+      "weeks_singles": 11,
+      "legs": 105,
+      "legs_landed": 0.2571
+     },
+     "recal+gap + filter": {
+      "pnl": 292.0,
+      "weeks_24": 9,
+      "weeks_singles": 5,
+      "legs": 51,
+      "legs_landed": 0.2941
+     }
+    }
+   }
+  },
+  {
+   "season": "2425",
+   "n": 1415,
+   "fit": {
+    "gap": [
+     0.0798,
+     -0.1217,
+     -0.5721
+    ],
+    "recal+gap": [
+     0.0201,
+     -0.0531,
+     -0.1419
+    ]
+   },
+   "raw": {
+    "logloss": 0.98104,
+    "draw_brier": 0.1901,
+    "calls": {
+     "accuracy": 0.5322,
+     "draw_calls": 6,
+     "draw_call_precision": 0.3333,
+     "draws_in_zone_31": 127
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 79,
+      "stated": 0.3221,
+      "landed": 0.3797
+     },
+     "5-8pt": {
+      "n": 58,
+      "stated": 0.3115,
+      "landed": 0.2069
+     },
+     "8-12pt": {
+      "n": 68,
+      "stated": 0.3075,
+      "landed": 0.3088
+     },
+     ">=12pt": {
+      "n": 27,
+      "stated": 0.305,
+      "landed": 0.2222
+     }
+    }
+   },
+   "recal": {
+    "logloss": 0.97327,
+    "draw_brier": 0.18988,
+    "calls": {
+     "accuracy": 0.5343,
+     "draw_calls": 1,
+     "draw_call_precision": 1.0,
+     "draws_in_zone_31": 175
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 90,
+      "stated": 0.3217,
+      "landed": 0.3444
+     },
+     "5-8pt": {
+      "n": 85,
+      "stated": 0.3119,
+      "landed": 0.2353
+     },
+     "8-12pt": {
+      "n": 83,
+      "stated": 0.3095,
+      "landed": 0.2771
+     },
+     ">=12pt": {
+      "n": 35,
+      "stated": 0.3062,
+      "landed": 0.3143
+     }
+    }
+   },
+   "gap": {
+    "logloss": 0.98085,
+    "draw_brier": 0.19001,
+    "calls": {
+     "accuracy": 0.5286,
+     "draw_calls": 31,
+     "draw_call_precision": 0.2581,
+     "draws_in_zone_31": 241
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 105,
+      "stated": 0.3278,
+      "landed": 0.3238
+     },
+     "5-8pt": {
+      "n": 84,
+      "stated": 0.3157,
+      "landed": 0.2976
+     },
+     "8-12pt": {
+      "n": 83,
+      "stated": 0.3132,
+      "landed": 0.2651
+     },
+     ">=12pt": {
+      "n": 41,
+      "stated": 0.3076,
+      "landed": 0.2683
+     }
+    }
+   },
+   "recal+gap": {
+    "logloss": 0.97337,
+    "draw_brier": 0.1899,
+    "calls": {
+     "accuracy": 0.5336,
+     "draw_calls": 2,
+     "draw_call_precision": 0.5,
+     "draws_in_zone_31": 195
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 101,
+      "stated": 0.3239,
+      "landed": 0.3564
+     },
+     "5-8pt": {
+      "n": 95,
+      "stated": 0.3133,
+      "landed": 0.2316
+     },
+     "8-12pt": {
+      "n": 85,
+      "stated": 0.3106,
+      "landed": 0.2706
+     },
+     ">=12pt": {
+      "n": 39,
+      "stated": 0.3069,
+      "landed": 0.2821
+     }
+    }
+   },
+   "money": {
+    "closing": {
+     "raw + filter (today)": {
+      "pnl": 658.0,
+      "weeks_24": 15,
+      "weeks_singles": 6,
+      "legs": 78,
+      "legs_landed": 0.3333
+     },
+     "raw, no filter": {
+      "pnl": 633.0,
+      "weeks_24": 24,
+      "weeks_singles": 5,
+      "legs": 111,
+      "legs_landed": 0.3423
+     },
+     "recal, no filter": {
+      "pnl": 134.0,
+      "weeks_24": 30,
+      "weeks_singles": 5,
+      "legs": 135,
+      "legs_landed": 0.3333
+     },
+     "recal + filter": {
+      "pnl": 248.0,
+      "weeks_24": 21,
+      "weeks_singles": 10,
+      "legs": 114,
+      "legs_landed": 0.3333
+     },
+     "gap, no filter": {
+      "pnl": -147.0,
+      "weeks_24": 31,
+      "weeks_singles": 4,
+      "legs": 136,
+      "legs_landed": 0.2941
+     },
+     "gap + filter": {
+      "pnl": 234.0,
+      "weeks_24": 28,
+      "weeks_singles": 2,
+      "legs": 118,
+      "legs_landed": 0.3136
+     },
+     "recal+gap, no filter": {
+      "pnl": 54.0,
+      "weeks_24": 33,
+      "weeks_singles": 3,
+      "legs": 141,
+      "legs_landed": 0.3262
+     },
+     "recal+gap + filter": {
+      "pnl": 283.0,
+      "weeks_24": 26,
+      "weeks_singles": 6,
+      "legs": 122,
+      "legs_landed": 0.3361
+     }
+    },
+    "winner-like": {
+     "raw + filter (today)": {
+      "pnl": 765.0,
+      "weeks_24": 15,
+      "weeks_singles": 6,
+      "legs": 78,
+      "legs_landed": 0.3333
+     },
+     "raw, no filter": {
+      "pnl": 769.0,
+      "weeks_24": 24,
+      "weeks_singles": 5,
+      "legs": 111,
+      "legs_landed": 0.3423
+     },
+     "recal, no filter": {
+      "pnl": 262.0,
+      "weeks_24": 30,
+      "weeks_singles": 5,
+      "legs": 135,
+      "legs_landed": 0.3333
+     },
+     "recal + filter": {
+      "pnl": 356.0,
+      "weeks_24": 21,
+      "weeks_singles": 10,
+      "legs": 114,
+      "legs_landed": 0.3333
+     },
+     "gap, no filter": {
+      "pnl": -35.0,
+      "weeks_24": 31,
+      "weeks_singles": 4,
+      "legs": 136,
+      "legs_landed": 0.2941
+     },
+     "gap + filter": {
+      "pnl": 356.0,
+      "weeks_24": 28,
+      "weeks_singles": 2,
+      "legs": 118,
+      "legs_landed": 0.3136
+     },
+     "recal+gap, no filter": {
+      "pnl": 185.0,
+      "weeks_24": 33,
+      "weeks_singles": 3,
+      "legs": 141,
+      "legs_landed": 0.3262
+     },
+     "recal+gap + filter": {
+      "pnl": 407.0,
+      "weeks_24": 26,
+      "weeks_singles": 6,
+      "legs": 122,
+      "legs_landed": 0.3361
+     }
+    }
+   }
+  },
+  {
+   "season": "2526",
+   "n": 1416,
+   "fit": {
+    "gap": [
+     0.0732,
+     -0.0887,
+     -0.5317
+    ],
+    "recal+gap": [
+     0.0134,
+     -0.0333,
+     -0.0976
+    ]
+   },
+   "raw": {
+    "logloss": 0.99527,
+    "draw_brier": 0.18878,
+    "calls": {
+     "accuracy": 0.5233,
+     "draw_calls": 2,
+     "draw_call_precision": 0.5,
+     "draws_in_zone_31": 146
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 99,
+      "stated": 0.3216,
+      "landed": 0.3535
+     },
+     "5-8pt": {
+      "n": 81,
+      "stated": 0.3104,
+      "landed": 0.2469
+     },
+     "8-12pt": {
+      "n": 58,
+      "stated": 0.3074,
+      "landed": 0.2931
+     },
+     ">=12pt": {
+      "n": 19,
+      "stated": 0.3045,
+      "landed": 0.2632
+     }
+    }
+   },
+   "recal": {
+    "logloss": 0.99403,
+    "draw_brier": 0.18903,
+    "calls": {
+     "accuracy": 0.5191,
+     "draw_calls": 0,
+     "draw_call_precision": null,
+     "draws_in_zone_31": 197
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 105,
+      "stated": 0.3198,
+      "landed": 0.2952
+     },
+     "5-8pt": {
+      "n": 98,
+      "stated": 0.313,
+      "landed": 0.3163
+     },
+     "8-12pt": {
+      "n": 106,
+      "stated": 0.3086,
+      "landed": 0.2925
+     },
+     ">=12pt": {
+      "n": 34,
+      "stated": 0.3037,
+      "landed": 0.2059
+     }
+    }
+   },
+   "gap": {
+    "logloss": 0.99608,
+    "draw_brier": 0.18906,
+    "calls": {
+     "accuracy": 0.5233,
+     "draw_calls": 25,
+     "draw_call_precision": 0.36,
+     "draws_in_zone_31": 269
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 144,
+      "stated": 0.3275,
+      "landed": 0.3194
+     },
+     "5-8pt": {
+      "n": 86,
+      "stated": 0.3153,
+      "landed": 0.3023
+     },
+     "8-12pt": {
+      "n": 87,
+      "stated": 0.3107,
+      "landed": 0.2874
+     },
+     ">=12pt": {
+      "n": 38,
+      "stated": 0.3056,
+      "landed": 0.1842
+     }
+    }
+   },
+   "recal+gap": {
+    "logloss": 0.99425,
+    "draw_brier": 0.18911,
+    "calls": {
+     "accuracy": 0.5191,
+     "draw_calls": 0,
+     "draw_call_precision": null,
+     "draws_in_zone_31": 218
+    },
+    "buckets": {
+     "<5pt": {
+      "n": 114,
+      "stated": 0.3214,
+      "landed": 0.2895
+     },
+     "5-8pt": {
+      "n": 106,
+      "stated": 0.3138,
+      "landed": 0.3396
+     },
+     "8-12pt": {
+      "n": 106,
+      "stated": 0.3092,
+      "landed": 0.2925
+     },
+     ">=12pt": {
+      "n": 41,
+      "stated": 0.3044,
+      "landed": 0.2439
+     }
+    }
+   },
+   "money": {
+    "closing": {
+     "raw + filter (today)": {
+      "pnl": 187.0,
+      "weeks_24": 22,
+      "weeks_singles": 5,
+      "legs": 103,
+      "legs_landed": 0.3592
+     },
+     "raw, no filter": {
+      "pnl": -6.0,
+      "weeks_24": 25,
+      "weeks_singles": 4,
+      "legs": 112,
+      "legs_landed": 0.3393
+     },
+     "recal, no filter": {
+      "pnl": -593.0,
+      "weeks_24": 34,
+      "weeks_singles": 2,
+      "legs": 142,
+      "legs_landed": 0.2958
+     },
+     "recal + filter": {
+      "pnl": 89.0,
+      "weeks_24": 25,
+      "weeks_singles": 5,
+      "legs": 115,
+      "legs_landed": 0.3217
+     },
+     "gap, no filter": {
+      "pnl": -582.0,
+      "weeks_24": 36,
+      "weeks_singles": 1,
+      "legs": 147,
+      "legs_landed": 0.3061
+     },
+     "gap + filter": {
+      "pnl": -195.0,
+      "weeks_24": 27,
+      "weeks_singles": 7,
+      "legs": 129,
+      "legs_landed": 0.3178
+     },
+     "recal+gap, no filter": {
+      "pnl": -822.0,
+      "weeks_24": 35,
+      "weeks_singles": 2,
+      "legs": 146,
+      "legs_landed": 0.2877
+     },
+     "recal+gap + filter": {
+      "pnl": -330.0,
+      "weeks_24": 27,
+      "weeks_singles": 5,
+      "legs": 123,
+      "legs_landed": 0.3089
+     }
+    },
+    "winner-like": {
+     "raw + filter (today)": {
+      "pnl": 286.0,
+      "weeks_24": 22,
+      "weeks_singles": 5,
+      "legs": 103,
+      "legs_landed": 0.3592
+     },
+     "raw, no filter": {
+      "pnl": 93.0,
+      "weeks_24": 25,
+      "weeks_singles": 4,
+      "legs": 112,
+      "legs_landed": 0.3393
+     },
+     "recal, no filter": {
+      "pnl": -502.0,
+      "weeks_24": 34,
+      "weeks_singles": 2,
+      "legs": 142,
+      "legs_landed": 0.2958
+     },
+     "recal + filter": {
+      "pnl": 196.0,
+      "weeks_24": 25,
+      "weeks_singles": 5,
+      "legs": 115,
+      "legs_landed": 0.3217
+     },
+     "gap, no filter": {
+      "pnl": -485.0,
+      "weeks_24": 36,
+      "weeks_singles": 1,
+      "legs": 147,
+      "legs_landed": 0.3061
+     },
+     "gap + filter": {
+      "pnl": -95.0,
+      "weeks_24": 27,
+      "weeks_singles": 7,
+      "legs": 129,
+      "legs_landed": 0.3178
+     },
+     "recal+gap, no filter": {
+      "pnl": -741.0,
+      "weeks_24": 35,
+      "weeks_singles": 2,
+      "legs": 146,
+      "legs_landed": 0.2877
+     },
+     "recal+gap + filter": {
+      "pnl": -243.0,
+      "weeks_24": 27,
+      "weeks_singles": 5,
+      "legs": 123,
+      "legs_landed": 0.3089
+     }
+    }
+   }
+  }
+ ]
+}
