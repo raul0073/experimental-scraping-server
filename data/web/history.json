@@ -1,10 +1,56 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-30",
  "leagues": {
   "esp-la-liga": {
    "name": "ESP-La Liga",
    "crest": "/logos/leagues/ESP-La Liga.png",
    "rows": [
+    {
+     "kickoff": "2026-12-02",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "p": {
+      "home": 24.3,
+      "draw": 22.2,
+      "away": 53.5
+     },
+     "call": "away",
+     "our_score": "1-2",
+     "our_xg": [
+      1.3,
+      2.0
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Barcelona",
+     "away": "Atlético Madrid",
+     "p": {
+      "home": 68.0,
+      "draw": 16.7,
+      "away": 15.3
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      2.77,
+      1.09
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
     {
      "kickoff": "2026-11-30",
      "home": "Espanyol",
@@ -43,11 +89,14 @@
       1.34,
       1.06
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-1",
+     "real_xg": [
+      0.73,
+      1.11
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -66,11 +115,14 @@
       1.52,
       0.96
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-4",
+     "real_xg": [
+      1.6,
+      1.68
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -89,11 +141,14 @@
       1.13,
       2.36
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-5",
+     "real_xg": [
+      1.16,
+      3.49
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -112,11 +167,14 @@
       1.27,
       1.38
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-2",
+     "real_xg": [
+      1.16,
+      1.47
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -135,11 +193,14 @@
       2.23,
       0.82
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-2",
+     "real_xg": [
+      2.19,
+      1.4
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -158,11 +219,14 @@
       1.8,
       1.07
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-1",
+     "real_xg": [
+      0.62,
+      1.35
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -181,11 +245,14 @@
       0.82,
       1.59
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-4",
+     "real_xg": [
+      2.03,
+      3.89
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -204,11 +271,14 @@
       1.24,
       1.75
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-3",
+     "real_xg": [
+      1.27,
+      2.16
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -227,11 +297,14 @@
       2.09,
       1.28
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-3",
+     "real_xg": [
+      1.75,
+      1.45
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3613,8 +3686,8 @@
      "recorded": "2026-09-10"
     }
    ],
-   "graded": 89,
-   "hits": 51,
+   "graded": 98,
+   "hits": 54,
    "exact": 10,
    "reconstructed": 41,
    "teams": {
@@ -3645,6 +3718,236 @@
    "crest": "/logos/leagues/ENG-Premier League.png",
    "rows": [
     {
+     "kickoff": "2026-12-03",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "p": {
+      "home": 43.2,
+      "draw": 28.7,
+      "away": 28.1
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.21,
+      1.07
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Newcastle",
+     "away": "Manchester Utd",
+     "p": {
+      "home": 39.2,
+      "draw": 27.5,
+      "away": 33.3
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      1.46,
+      1.58
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Manchester City",
+     "away": "Leeds United",
+     "p": {
+      "home": 51.9,
+      "draw": 25.0,
+      "away": 23.1
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.73,
+      0.99
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Liverpool",
+     "away": "Sunderland",
+     "p": {
+      "home": 56.5,
+      "draw": 23.1,
+      "away": 20.4
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.68,
+      0.88
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Hull City",
+     "away": "Nottingham",
+     "p": {
+      "home": 28.1,
+      "draw": 31.2,
+      "away": 40.7
+     },
+     "call": "away",
+     "our_score": "0-1",
+     "our_xg": [
+      1.02,
+      1.3
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Chelsea",
+     "away": "Crystal Palace",
+     "p": {
+      "home": 49.4,
+      "draw": 24.6,
+      "away": 26.0
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      1.83,
+      1.27
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "p": {
+      "home": 24.2,
+      "draw": 24.7,
+      "away": 51.1
+     },
+     "call": "away",
+     "our_score": "0-1",
+     "our_xg": [
+      0.96,
+      1.84
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Bournemouth",
+     "away": "Brighton",
+     "p": {
+      "home": 40.2,
+      "draw": 28.9,
+      "away": 30.9
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      1.49,
+      1.35
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-02",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "p": {
+      "home": 48.0,
+      "draw": 27.6,
+      "away": 24.4
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.64,
+      1.06
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-01",
+     "home": "Coventry City",
+     "away": "Ipswich Town",
+     "p": {
+      "home": 39.9,
+      "draw": 30.9,
+      "away": 29.2
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.27,
+      1.18
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
      "kickoff": "2026-11-29",
      "home": "Sunderland",
      "away": "Tottenham",
@@ -3659,11 +3962,14 @@
       1.15,
       1.14
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-2",
+     "real_xg": [
+      0.79,
+      1.34
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3682,11 +3988,14 @@
       1.35,
       1.3
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-2",
+     "real_xg": [
+      1.41,
+      1.98
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3705,11 +4014,14 @@
       1.06,
       1.36
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-1",
+     "real_xg": [
+      0.99,
+      1.49
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3728,11 +4040,14 @@
       1.54,
       1.01
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-3",
+     "real_xg": [
+      0.85,
+      1.29
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3751,11 +4066,14 @@
       1.77,
       1.11
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-1",
+     "real_xg": [
+      1.93,
+      1.06
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3774,11 +4092,14 @@
       1.52,
       1.06
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-2",
+     "real_xg": [
+      2.62,
+      1.14
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3797,11 +4118,14 @@
       1.83,
       1.15
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-4",
+     "real_xg": [
+      1.84,
+      2.22
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3820,11 +4144,14 @@
       1.34,
       0.74
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-0",
+     "real_xg": [
+      2.75,
+      0.55
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3843,11 +4170,14 @@
       1.25,
       1.54
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-2",
+     "real_xg": [
+      0.97,
+      2.71
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -3866,11 +4196,14 @@
       1.27,
       1.35
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-2",
+     "real_xg": [
+      1.68,
+      1.15
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6735,8 +7068,8 @@
      "recorded": "2026-09-10"
     }
    ],
-   "graded": 80,
-   "hits": 36,
+   "graded": 90,
+   "hits": 38,
    "exact": 7,
    "reconstructed": 30,
    "teams": {
@@ -6767,6 +7100,213 @@
    "crest": "/logos/leagues/FRA-Ligue 1.png",
    "rows": [
     {
+     "kickoff": "2026-12-06",
+     "home": "Troyes",
+     "away": "Lyon",
+     "p": {
+      "home": 30.5,
+      "draw": 30.0,
+      "away": 39.6
+     },
+     "call": "away",
+     "our_score": "0-1",
+     "our_xg": [
+      1.2,
+      1.36
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-06",
+     "home": "Rennes",
+     "away": "Brest",
+     "p": {
+      "home": 50.8,
+      "draw": 24.1,
+      "away": 25.1
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      2.06,
+      1.25
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-06",
+     "home": "Marseille",
+     "away": "Nice",
+     "p": {
+      "home": 53.6,
+      "draw": 23.8,
+      "away": 22.6
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      2.2,
+      1.19
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Strasbourg",
+     "away": "Lorient",
+     "p": {
+      "home": 45.9,
+      "draw": 28.9,
+      "away": 25.2
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.61,
+      1.04
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Paris FC",
+     "away": "Le Mans",
+     "p": {
+      "home": 56.1,
+      "draw": 24.0,
+      "away": 19.9
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.82,
+      1.01
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Monaco",
+     "away": "Angers",
+     "p": {
+      "home": 66.5,
+      "draw": 19.5,
+      "away": 14.0
+     },
+     "call": "home",
+     "our_score": "2-0",
+     "our_xg": [
+      2.11,
+      0.89
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Lille",
+     "away": "Auxerre",
+     "p": {
+      "home": 62.3,
+      "draw": 22.6,
+      "away": 15.0
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.73,
+      0.66
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Lens",
+     "away": "Le Havre",
+     "p": {
+      "home": 72.5,
+      "draw": 16.2,
+      "away": 11.3
+     },
+     "call": "home",
+     "our_score": "2-0",
+     "our_xg": [
+      2.69,
+      0.76
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-04",
+     "home": "Toulouse",
+     "away": "PSG",
+     "p": {
+      "home": 27.6,
+      "draw": 25.6,
+      "away": 46.9
+     },
+     "call": "away",
+     "our_score": "0-1",
+     "our_xg": [
+      1.07,
+      1.71
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
      "kickoff": "2026-11-29",
      "home": "Toulouse",
      "away": "Rennes",
@@ -6781,11 +7321,14 @@
       1.79,
       1.26
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-2",
+     "real_xg": [
+      2.65,
+      1.95
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6804,11 +7347,14 @@
       1.71,
       1.13
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-3",
+     "real_xg": [
+      1.12,
+      2.24
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6827,11 +7373,14 @@
       1.27,
       1.61
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-2",
+     "real_xg": [
+      0.85,
+      2.29
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6850,11 +7399,14 @@
       2.34,
       0.73
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-0",
+     "real_xg": [
+      3.03,
+      1.23
+     ],
+     "outcome_hit": true,
+     "score_hit": true,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6873,11 +7425,14 @@
       1.38,
       1.18
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "4-1",
+     "real_xg": [
+      2.45,
+      0.77
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6896,11 +7451,14 @@
       0.93,
       1.61
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-1",
+     "real_xg": [
+      0.71,
+      1.39
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6919,11 +7477,14 @@
       1.28,
       1.51
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-3",
+     "real_xg": [
+      0.93,
+      4.15
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6942,11 +7503,14 @@
       0.91,
       1.93
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-5",
+     "real_xg": [
+      1.28,
+      2.1
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -6965,11 +7529,14 @@
       1.37,
       1.21
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-0",
+     "real_xg": [
+      2.41,
+      2.35
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9548,9 +10115,9 @@
      "recorded": "2026-09-10"
     }
    ],
-   "graded": 72,
-   "hits": 35,
-   "exact": 6,
+   "graded": 81,
+   "hits": 40,
+   "exact": 7,
    "reconstructed": 27,
    "teams": {
     "Auxerre": "/logos/FRA-Ligue 1/Auxerre.png",
@@ -9638,11 +10205,14 @@
       1.28,
       1.37
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-0",
+     "real_xg": [
+      0.94,
+      0.33
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9661,11 +10231,14 @@
       1.01,
       1.7
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-0",
+     "real_xg": [
+      0.77,
+      1.52
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9684,11 +10257,14 @@
       2.52,
       1.02
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "4-0",
+     "real_xg": [
+      3.44,
+      0.8
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9707,11 +10283,14 @@
       1.16,
       1.24
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-0",
+     "real_xg": [
+      1.36,
+      0.72
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9730,11 +10309,14 @@
       1.09,
       1.31
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-2",
+     "real_xg": [
+      1.2,
+      2.41
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9753,11 +10335,14 @@
       2.6,
       0.64
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "4-0",
+     "real_xg": [
+      2.71,
+      1.0
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9776,11 +10361,14 @@
       2.46,
       1.23
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-0",
+     "real_xg": [
+      2.5,
+      0.95
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -9799,11 +10387,14 @@
       1.48,
       1.74
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-0",
+     "real_xg": [
+      1.28,
+      1.4
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -12928,8 +13519,8 @@
      "recorded": "2026-09-10"
     }
    ],
-   "graded": 90,
-   "hits": 48,
+   "graded": 98,
+   "hits": 53,
    "exact": 9,
    "reconstructed": 30,
    "teams": {
@@ -12960,6 +13551,213 @@
    "crest": "/logos/leagues/GER-Bundesliga.png",
    "rows": [
     {
+     "kickoff": "2026-12-06",
+     "home": "Schalke 04",
+     "away": "Dortmund",
+     "p": {
+      "home": 19.0,
+      "draw": 22.1,
+      "away": 58.9
+     },
+     "call": "away",
+     "our_score": "0-1",
+     "our_xg": [
+      0.76,
+      1.99
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-06",
+     "home": "Elversberg",
+     "away": "Stuttgart",
+     "p": {
+      "home": 30.1,
+      "draw": 28.0,
+      "away": 41.9
+     },
+     "call": "away",
+     "our_score": "1-2",
+     "our_xg": [
+      1.15,
+      1.8
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Union Berlin",
+     "away": "Hamburger SV",
+     "p": {
+      "home": 35.8,
+      "draw": 31.7,
+      "away": 32.5
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.07,
+      1.04
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "RB Leipzig",
+     "away": "Mainz 05",
+     "p": {
+      "home": 55.0,
+      "draw": 21.9,
+      "away": 23.0
+     },
+     "call": "home",
+     "our_score": "2-1",
+     "our_xg": [
+      1.89,
+      1.3
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Leverkusen",
+     "away": "Gladbach",
+     "p": {
+      "home": 65.6,
+      "draw": 18.3,
+      "away": 16.1
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.88,
+      0.93
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Freiburg",
+     "away": "Hoffenheim",
+     "p": {
+      "home": 39.3,
+      "draw": 25.6,
+      "away": 35.1
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.06,
+      1.3
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Frankfurt",
+     "away": "Werder Bremen",
+     "p": {
+      "home": 43.1,
+      "draw": 28.3,
+      "away": 28.6
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.18,
+      0.99
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-05",
+     "home": "Augsburg",
+     "away": "Köln",
+     "p": {
+      "home": 39.3,
+      "draw": 30.8,
+      "away": 29.9
+     },
+     "call": "home",
+     "our_score": "1-0",
+     "our_xg": [
+      1.38,
+      1.38
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
+     "kickoff": "2026-12-04",
+     "home": "Bayern Munich",
+     "away": "Paderborn 07",
+     "p": {
+      "home": 77.6,
+      "draw": 14.1,
+      "away": 8.3
+     },
+     "call": "home",
+     "our_score": "2-0",
+     "our_xg": [
+      2.93,
+      0.91
+     ],
+     "status": "pending",
+     "score": null,
+     "real_xg": null,
+     "outcome_hit": null,
+     "score_hit": null,
+     "retro": false,
+     "recorded": "2026-11-30"
+    },
+    {
      "kickoff": "2026-11-29",
      "home": "Hoffenheim",
      "away": "Augsburg",
@@ -12974,11 +13772,14 @@
       1.78,
       1.04
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-4",
+     "real_xg": [
+      1.07,
+      2.27
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -12997,11 +13798,14 @@
       1.02,
       1.55
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-2",
+     "real_xg": [
+      2.2,
+      1.87
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13020,11 +13824,14 @@
       1.33,
       1.27
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "1-2",
+     "real_xg": [
+      1.46,
+      3.04
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13043,11 +13850,14 @@
       1.58,
       1.11
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-2",
+     "real_xg": [
+      1.88,
+      1.57
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13066,11 +13876,14 @@
       1.16,
       0.81
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "8-1",
+     "real_xg": [
+      5.27,
+      1.32
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13089,11 +13902,14 @@
       1.61,
       0.91
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "2-1",
+     "real_xg": [
+      2.02,
+      0.7
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13112,11 +13928,14 @@
       1.76,
       1.07
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "5-0",
+     "real_xg": [
+      2.58,
+      1.72
+     ],
+     "outcome_hit": true,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13135,11 +13954,14 @@
       0.71,
       2.73
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "0-0",
+     "real_xg": [
+      0.73,
+      0.85
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -13158,11 +13980,14 @@
       1.13,
       1.05
      ],
-     "status": "pending",
-     "score": null,
-     "real_xg": null,
-     "outcome_hit": null,
-     "score_hit": null,
+     "status": "graded",
+     "score": "3-3",
+     "real_xg": [
+      2.29,
+      2.78
+     ],
+     "outcome_hit": false,
+     "score_hit": false,
      "retro": false,
      "recorded": "2026-11-24"
     },
@@ -15507,8 +16332,8 @@
      "recorded": "2026-09-10"
     }
    ],
-   "graded": 72,
-   "hits": 41,
+   "graded": 81,
+   "hits": 43,
    "exact": 13,
    "reconstructed": 18,
    "teams": {

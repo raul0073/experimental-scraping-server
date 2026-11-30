@@ -2,7 +2,7 @@
   "league": "FRA-Ligue 1",
   "season": "2627",
   "match_count": 306,
-  "played_count": 99,
+  "played_count": 108,
   "matches": [
     {
       "date": "2026-08-21",
@@ -1297,11 +1297,11 @@
       "week": 12,
       "home_team": "Brest",
       "away_team": "Paris FC",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 1,
+      "away_goals": 0,
+      "played": true,
       "venue": "Stade Francis-Le Blé",
-      "referee": null,
+      "referee": "Ruddy Buquet",
       "game_id": "2026-11-27 Brest-Paris FC"
     },
     {
@@ -1310,11 +1310,11 @@
       "week": 12,
       "home_team": "Angers",
       "away_team": "Lens",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 2,
+      "away_goals": 5,
+      "played": true,
       "venue": "Stade Raymond Kopa",
-      "referee": null,
+      "referee": "Romain Lissorgue",
       "game_id": "2026-11-28 Angers-Lens"
     },
     {
@@ -1323,11 +1323,11 @@
       "week": 12,
       "home_team": "Le Havre",
       "away_team": "Strasbourg",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 1,
+      "away_goals": 3,
+      "played": true,
       "venue": "Stade Océane",
-      "referee": null,
+      "referee": "Geoffrey Kubler",
       "game_id": "2026-11-28 Le Havre-Strasbourg"
     },
     {
@@ -1336,11 +1336,11 @@
       "week": 12,
       "home_team": "Le Mans",
       "away_team": "Lille",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 2,
+      "away_goals": 1,
+      "played": true,
       "venue": "Stade Marie Marvingt",
-      "referee": null,
+      "referee": "Mathieu Vernice",
       "game_id": "2026-11-28 Le Mans-Lille"
     },
     {
@@ -1349,11 +1349,11 @@
       "week": 12,
       "home_team": "Nice",
       "away_team": "Troyes",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 4,
+      "away_goals": 1,
+      "played": true,
       "venue": "Allianz Riviera",
-      "referee": null,
+      "referee": "Aurélien Petit",
       "game_id": "2026-11-28 Nice-Troyes"
     },
     {
@@ -1362,11 +1362,11 @@
       "week": 12,
       "home_team": "PSG",
       "away_team": "Lorient",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 2,
+      "away_goals": 0,
+      "played": true,
       "venue": "Parc des Princes",
-      "referee": null,
+      "referee": "Bastien Dechepy",
       "game_id": "2026-11-28 Paris SG-Lorient"
     },
     {
@@ -1375,11 +1375,11 @@
       "week": 12,
       "home_team": "Auxerre",
       "away_team": "Marseille",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 0,
+      "away_goals": 2,
+      "played": true,
       "venue": "Stade de l'Abbé Deschamps",
-      "referee": null,
+      "referee": "Jérémie Pignard",
       "game_id": "2026-11-29 Auxerre-Marseille"
     },
     {
@@ -1388,11 +1388,11 @@
       "week": 12,
       "home_team": "Lyon",
       "away_team": "Monaco",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 1,
+      "away_goals": 3,
+      "played": true,
       "venue": "Groupama Stadium",
-      "referee": null,
+      "referee": "Jérôme Brisard",
       "game_id": "2026-11-29 Lyon-Monaco"
     },
     {
@@ -1401,11 +1401,11 @@
       "week": 12,
       "home_team": "Toulouse",
       "away_team": "Rennes",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 3,
+      "away_goals": 2,
+      "played": true,
       "venue": "Stadium de Toulouse",
-      "referee": null,
+      "referee": "Guillaume Paradis",
       "game_id": "2026-11-29 Toulouse-Rennes"
     },
     {
@@ -1685,19 +1685,6 @@
       "date": "2027-01-02",
       "time": "21:00 (22:00)",
       "week": 15,
-      "home_team": "Paris FC",
-      "away_team": "Le Havre",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
-      "venue": "Stade Jean-Bouin",
-      "referee": null,
-      "game_id": "2027-01-02 Paris FC-Le Havre"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00 (22:00)",
-      "week": 15,
       "home_team": "Toulouse",
       "away_team": "Angers",
       "home_goals": null,
@@ -1758,6 +1745,19 @@
       "venue": "Decathlon Arena - Stade Pierre-Mauroy",
       "referee": null,
       "game_id": "2027-01-03 Lille-Strasbourg"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "17:15 (18:15)",
+      "week": 15,
+      "home_team": "Paris FC",
+      "away_team": "Le Havre",
+      "home_goals": null,
+      "away_goals": null,
+      "played": false,
+      "venue": "Stade Jean-Bouin",
+      "referee": null,
+      "game_id": "2027-01-03 Paris FC-Le Havre"
     },
     {
       "date": "2027-01-15",
