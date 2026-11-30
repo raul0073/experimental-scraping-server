@@ -1242,6 +1242,102 @@ const FORM_TONE: Record<FormGame["r"], string> = {
   L: "bg-[#f6eaea] text-[#8a2b2b]",
 };
 
+
+type Grid = NonNullable<Sheet["grid"]>;
+type GridRow = Grid["rows"][number];
+type GridResult = NonNullable<GridRow["home_h"]>;
+
+function GridCell({ r }: { r: GridResult | null }) {
+  if (!r) return <td className="px-1 py-[3px] text-center text-ink-3">·</td>;
+  return (
+    <td className="px-1 py-[3px] text-center">
+      <span className={`num inline-block min-w-[30px] rounded px-1 py-0.5 ${FORM_TONE[r.r]}`}>
+        {r.score}
+      </span>
+    </td>
+  );
+}
+
+/** THE RESULTS GRID (user, 2026-11-30, from a stats-site screenshot): the
+ *  league table as of kickoff, one row per team, and against each of them
+ *  the two sides' results home and away. The point is the vertical read:
+ *  how each side fared against the teams around a given position, which the
+ *  last-eight strip cannot show. Each side's own row is a bar with its name
+ *  and position; the other side's columns on that row hold the head-to-head.
+ *  Closed by default under the sheet - twenty rows is a page. */
+function ResultsGrid({ sheet }: { sheet: Sheet }) {
+  const g = sheet.grid;
+  if (!g || g.rows.length === 0) return null;
+  const A = sheet.home.team;
+  const B = sheet.away.team;
+  return (
+    <details className="mt-2 text-[11.5px] text-ink-2">
+      <summary className="num cursor-pointer select-none text-ink-3">
+        results grid · {A} {g.home_pos != null && `(${g.home_pos}th)`} v {B}{" "}
+        {g.away_pos != null && `(${g.away_pos}th)`} against every team, table order
+      </summary>
+      <div className="mt-1.5 overflow-x-auto">
+        <table className="w-full border-collapse text-[11.5px]">
+          <thead>
+            <tr className="text-[10.5px] uppercase tracking-wider text-ink-3">
+              <th colSpan={2} className="pb-1 text-left font-semibold text-ink">
+                {A}
+              </th>
+              <th className="pb-1 text-center font-semibold">opponent</th>
+              <th colSpan={2} className="pb-1 text-right font-semibold text-ink">
+                {B}
+              </th>
+            </tr>
+            <tr className="text-[10.5px] text-ink-3">
+              <th className="pb-1 text-center font-semibold">home</th>
+              <th className="pb-1 text-center font-normal">away</th>
+              <th className="pb-1 text-center font-normal">pos · pts</th>
+              <th className="pb-1 text-center font-normal">home</th>
+              <th className="pb-1 text-center font-semibold">away</th>
+            </tr>
+          </thead>
+          <tbody>
+            {g.rows.map((row) => {
+              const isA = row.team === A;
+              const isB = row.team === B;
+              const bar = (name: string, tone: string) => (
+                <td colSpan={2} className={`px-2 py-[3px] text-center text-[11px] font-semibold ${tone}`}>
+                  {name}
+                </td>
+              );
+              return (
+                <tr key={row.team} className={`border-t border-line ${isA || isB ? "bg-[#f7f8f9]" : ""}`}>
+                  {isA ? bar(A, "bg-[#dfe9f5] text-[#1d4f8c]") : (
+                    <>
+                      <GridCell r={row.home_h} />
+                      <GridCell r={row.home_a} />
+                    </>
+                  )}
+                  <td className="px-2 py-[3px] text-center">
+                    <span className="num text-ink-3">{row.pos}</span>{" "}
+                    <span className={isA || isB ? "font-semibold text-ink" : ""}>{row.team}</span>{" "}
+                    <span className="num text-ink-3">{row.pts}</span>
+                  </td>
+                  {isB ? bar(B, "bg-[#e0f1e7] text-[#1f6b3d]") : (
+                    <>
+                      <GridCell r={row.away_h} />
+                      <GridCell r={row.away_a} />
+                    </>
+                  )}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+        <div className="num mt-1 text-[10.5px] text-ink-3">
+          Scores read from each side&apos;s own view. The bold columns are the
+          venues of this fixture: {A} at home, {B} away.
+        </div>
+      </div>
+    </details>
+  );
+}
+
 /** THE RESULTS-PAGE NUMBERS, next to the candidate. On 2026-11-20 a tie
  *  between two draw candidates was settled by opening a stats site: home
  *  record at home, away record away, draws this season, the last eight with
@@ -1332,6 +1428,7 @@ function FormSheet({ sheet }: { sheet?: Sheet | null }) {
             ))}
         </tbody>
       </table>
+      <ResultsGrid sheet={sheet} />
     </details>
   );
 }
@@ -1790,9 +1887,10 @@ export function Picks() {
         </div>
         <p className="mt-1 text-[12.5px] leading-relaxed text-ink-2">
           The rule: draws at 30% or more, highest first, no team twice, at most
-          four, and never a game where the favourite stands 8 points or more
-          above the draw. Four play שיטה 2/4. Three play as singles. Two or
-          fewer, the pot sits out.{" "}
+          four, and never a game where the home side is favourite by 8 points
+          or more over the draw (an away favourite&apos;s edge is no bar: those
+          draws land more often, not less). Four play שיטה 2/4. Three play as
+          singles. Two or fewer, the pot sits out.{" "}
           {draws.length >= 3 ? (
             <>
               This week&apos;s legs:{" "}
@@ -1855,7 +1953,7 @@ export function Picks() {
         ) : null}
         <PickGroup
           title="Draws"
-          note={`The ticket, and the only board the slip pot bets. Ranked by the published draw probability — the same number the site shows — across the five leagues, normal confidence only; an exact tie goes to the form arm's classifier. Since 27 November a leg under 30% does not make the ticket, and since 29 November neither does a game whose favourite stands 8 points or more above the draw (those landed 25% against 31% stated over eight seasons; close games 36-38%): four qualifying draws play שיטה 2/4, three play as singles, fewer sit the week out${draws.length < 4 ? ` — ${draws.length} qualify this round` : ""}.`}
+          note={`The ticket, and the only board the slip pot bets. Ranked by the published draw probability — the same number the site shows — across the five leagues, normal confidence only; an exact tie goes to the form arm's classifier. Since 27 November a leg under 30% does not make the ticket, and since 29 November neither does a game whose home side is favourite by 8 points or more over the draw (those landed 25% against 31% stated over eight seasons; close games 34-40%, and a close away favourite is the best draw on the board, so an away edge is no bar): four qualifying draws play שיטה 2/4, three play as singles, fewer sit the week out${draws.length < 4 ? ` — ${draws.length} qualify this round` : ""}.`}
           picks={draws}
           book={{ defaultK: 2, store: `betting.book.${w.booked ?? w.window?.start}.draws` }}
         />

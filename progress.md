@@ -7,6 +7,12 @@ _Always up to date. What's done, what's in flight, what's next. Spec: `projectIn
 **LIVE, FIVE LEAGUES, 2026-09-23.** predictorous.com serves teams, players
 and managers for ENG/ESP/ITA/GER/FRA. Commit `cb9c74a` pushed.
 
+## The gap cap is home-only, and the results grid rides with every draw candidate (2026-11-30)
+
+**Home-only cap.** User: "my feel when away edges it more, that's a good draw as well." Measured on the same 902 legs split by side: a home favourite kills the draw as its gap grows (under 5 pts 34% landed, 5–8 29%, 8+ 25% against 31% stated); an away favourite does not (under 5 pts 40% landed against 33%, 8+ pts 44% on a thin 32 legs). Season grid, advisor's rule: home-only 0.08 beats both-sides 0.08 on every line: closing ROI +38.7% vs +36.6%, median 1,389 vs 1,342, 10th pct 795 vs 758, seasons up 78% vs 76%, four-draw weeks 130 vs 116. `DRAW_GAP_CAP` now applies only when `gap_side == "home"`; candidates carry `gap_side`; the why-not reads "home favourite N points above the draw"; advisor text and Picks copy updated.
+
+**Results grid** (`form_sheet._grid`, from the stats-site screenshot the user sent): the league table this season as of kickoff, one row per team in table order with points, and against each team the fixture's two sides' results home and away, coloured W/D/L; each side's own row is a bar with its position and the other side's head-to-head. `Sheet.grid` in the API; `ResultsGrid` under the form sheet on the Picks tab, closed by default (twenty rows). Shown, never ranked on.
+
 ## The gap stays a filter: moving it into the draw number fails out of sample (2026-11-30)
 
 **The question.** Should the gap correction live inside the published draw probability (one honest number everywhere, no ticket rule) rather than as the 8-point filter after the predictor?

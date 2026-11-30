@@ -125,6 +125,35 @@ export type SideSheet = {
  *  on: experiment_draw_window (2026-11-20) measured that these predict
  *  draws no better than the classifier's own window. Present on draw
  *  candidates and the watchlist; absent elsewhere. */
+/** One result from one side's point of view: "2-1", W/D/L. */
+export type GridResult = { score: string; r: "W" | "D" | "L" };
+
+/** One league opponent, in table order, with the fixture's two sides'
+ *  results against it: the home side at home and away, the away side at
+ *  home and away. Null where the game has not been played. On the row of
+ *  one of the two sides itself, its own columns are null and the other
+ *  side's columns hold the head-to-head. */
+export type GridRow = {
+  pos: number;
+  team: string;
+  pts: number;
+  gp: number;
+  gd: number;
+  home_h: GridResult | null;
+  home_a: GridResult | null;
+  away_h: GridResult | null;
+  away_a: GridResult | null;
+};
+
+/** THE RESULTS GRID (2026-11-30): the league table as of kickoff with both
+ *  sides' results against every team, so how each fared against teams in
+ *  the same part of the table reads at a glance. Shown, never ranked on. */
+export type Grid = {
+  rows: GridRow[];
+  home_pos: number | null;
+  away_pos: number | null;
+};
+
 export type Sheet = {
   season: string;
   /** The last result these numbers know about, "YYYY-MM-DD". Understat
@@ -133,6 +162,8 @@ export type Sheet = {
   through: string | null;
   home: SideSheet;
   away: SideSheet;
+  /** Absent from payloads served before 2026-11-30. */
+  grid?: Grid | null;
 };
 
 /** A fixture carrying the probability it was chosen on. The watchlist stops
@@ -147,8 +178,10 @@ export type Watch = Fixture & { pick_prob: number; sheet?: Sheet | null };
 export type Pick = Watch & {
   rank: number;
   pick_type: PickType;
-  /** Draw candidates only (2026-11-29): max(P(home), P(away)) - P(draw). */
+  /** Draw candidates only (2026-11-29): max(P(home), P(away)) - P(draw),
+   *  and which side holds it. The cap applies to a home favourite only. */
   gap?: number;
+  gap_side?: "home" | "away";
   /** Draw candidates only: on the ticket, or `why_not` says what cut it —
    *  the 30% floor, a favourite at or above the gap cap, or a full ticket. */
   ticket?: boolean;

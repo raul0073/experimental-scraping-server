@@ -81,6 +81,55 @@ def _side(timeline: List[Dict], team: str, before: str, season: str,
     }
 
 
+def _grid(timeline: List[Dict], home: str, away: str, before: str,
+          season: str) -> Dict[str, Any]:
+    """THE RESULTS GRID (user, 2026-11-30): the league table this season as
+    of `before`, one row per team, and against each of them the fixture's
+    two sides' results, home and away. Reads like the results-table page on
+    a stats site, so how each side fared against teams in the same part of
+    the table is visible at a glance. Rows for the two sides themselves carry
+    the other's head-to-head in the other's columns. Shown, not ranked on."""
+    this = [m for m in timeline if m["season"] == season and str(m["date"])[:10] < before]
+    tbl: Dict[str, Dict[str, Any]] = {}
+    for m in this:
+        h, a = m["home_team"], m["away_team"]
+        hg, ag = int(m["home_goals"]), int(m["away_goals"])
+        for t, gf, ga in ((h, hg, ag), (a, ag, hg)):
+            r = tbl.setdefault(t, {"team": t, "gp": 0, "pts": 0, "gf": 0, "ga": 0})
+            r["gp"] += 1
+            r["gf"] += gf
+            r["ga"] += ga
+            r["pts"] += 3 if gf > ga else 1 if gf == ga else 0
+    for t in (home, away):
+        tbl.setdefault(t, {"team": t, "gp": 0, "pts": 0, "gf": 0, "ga": 0})
+    order = sorted(tbl.values(), key=lambda r: (-r["pts"], -(r["gf"] - r["ga"]), -r["gf"], r["team"]))
+    by_pair: Dict[tuple, Dict[str, Any]] = {}
+    for m in this:
+        hg, ag = int(m["home_goals"]), int(m["away_goals"])
+        by_pair[(m["home_team"], m["away_team"])] = {
+            "score": f"{hg}-{ag}", "r": "W" if hg > ag else "D" if hg == ag else "L"}
+
+    def res(team: str, opp: str, at_home: bool) -> Optional[Dict[str, Any]]:
+        if at_home:
+            return by_pair.get((team, opp))
+        m = by_pair.get((opp, team))
+        if m is None:
+            return None
+        flip = {"W": "L", "L": "W", "D": "D"}
+        return {"score": "-".join(reversed(m["score"].split("-"))), "r": flip[m["r"]]}
+
+    rows = []
+    for i, r in enumerate(order, 1):
+        opp = r["team"]
+        rows.append({"pos": i, "team": opp, "pts": r["pts"], "gp": r["gp"],
+                     "gd": r["gf"] - r["ga"],
+                     "home_h": res(home, opp, True), "home_a": res(home, opp, False),
+                     "away_h": res(away, opp, True), "away_a": res(away, opp, False)})
+    return {"rows": rows,
+            "home_pos": next((x["pos"] for x in rows if x["team"] == home), None),
+            "away_pos": next((x["pos"] for x in rows if x["team"] == away), None)}
+
+
 def form_sheet(league: str, home: str, away: str, kickoff: str, season: str,
                seasons: List[str], cache: Optional[Dict[str, Any]] = None) -> Optional[Dict[str, Any]]:
     """Both sides' sheets as of `kickoff` (strictly before it, so a played
@@ -96,4 +145,5 @@ def form_sheet(league: str, home: str, away: str, kickoff: str, season: str,
             # say how old it is would have read as current for three weeks.
             "through": max(played) if played else None,
             "home": _side(timeline, home, before, season, at_home=True),
-            "away": _side(timeline, away, before, season, at_home=False)}
+            "away": _side(timeline, away, before, season, at_home=False),
+            "grid": _grid(timeline, home, away, before, season)}

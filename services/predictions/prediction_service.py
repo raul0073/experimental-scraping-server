@@ -523,9 +523,11 @@ class PredictionService:
         # advisor plays 2/4 on four, singles on three, and sits out under
         # three. The eight candidates stay on the board regardless.
         # THE GAP CAP (user, 2026-11-29; scripts/experiment_draw_gap.py): a
-        # draw whose favourite stands DRAW_GAP_CAP or more above it is skipped
-        # - those legs landed 25% against 31% stated over eight seasons, the
-        # close games 36-38%. The pool is ranked three deep so a skipped rank
+        # draw whose HOME favourite stands DRAW_GAP_CAP or more above it is
+        # skipped - those legs landed 25% against 31% stated over eight
+        # seasons, the close games 34-40%. An away favourite's edge is not a
+        # bar (2026-11-30: close away favourites are the best draws on the
+        # board, 40% landed). The pool is ranked three deep so a skipped rank
         # can be filled from below; every candidate says whether it made the
         # ticket and, if not, why, so the board can show the cut.
         from services.predictions.strategy_advisor import DRAW_FLOOR, DRAW_GAP_CAP
@@ -533,10 +535,11 @@ class PredictionService:
         for p in draw_pool:
             pr = p["probabilities"]
             p["gap"] = round(max(pr["home"], pr["away"]) - pr["draw"], 4)
+            p["gap_side"] = "home" if pr["home"] >= pr["away"] else "away"
             if p["pick_prob"] < DRAW_FLOOR:
                 p["why_not"] = f"below the {DRAW_FLOOR:.0%} floor"
-            elif p["gap"] >= DRAW_GAP_CAP:
-                p["why_not"] = (f"favourite {p['gap'] * 100:.1f} points above the draw "
+            elif p["gap_side"] == "home" and p["gap"] >= DRAW_GAP_CAP:
+                p["why_not"] = (f"home favourite {p['gap'] * 100:.1f} points above the draw "
                                 f"(cap {DRAW_GAP_CAP * 100:.0f})")
             elif len(draw_picks) >= N_DRAWS:
                 p["why_not"] = "ticket full"

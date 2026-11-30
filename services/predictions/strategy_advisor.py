@@ -118,6 +118,16 @@ DRAW_FLOOR = 0.30
 # into three-draw (singles) weeks. 0.10 kept more four-draw weeks for less
 # edge; 0.06 and under threw away too many weeks. The gap is
 # max(P(home), P(away)) - P(draw) on the published triplet.
+#
+# HOME FAVOURITES ONLY (2026-11-30, same harness split by side). A home
+# favourite kills the draw as its gap grows: under 5 points 34% landed,
+# 5-8 points 29%, 8+ points 25% against 31% stated. An away favourite does
+# not: under 5 points those legs landed 40% against 33% stated, the best
+# draw on the board, and 8+ points landed 44% on a thin 32 legs. Capping
+# home favourites only beat capping both on every measure: +38.7% against
+# +36.6% at closing, median season 1,389 against 1,342, the bad season 795
+# against 758, 130 four-draw weeks against 116. The user's read, measured:
+# "when away edges it, that's a good draw as well."
 DRAW_GAP_CAP = 0.08
 
 
@@ -363,14 +373,15 @@ def advise(weekly: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     lines.append(f"The draw board is {board} this week (top-4 average "
                  f"{board_avg:.1%} against a ~32% ceiling).")
     lines.append(f"FLOOR AND GAP: a draw makes the ticket at {DRAW_FLOOR:.0%} or more, "
-                 f"and only when the favourite stands under {DRAW_GAP_CAP:.0%} above it; "
+                 f"and not when a HOME favourite stands {DRAW_GAP_CAP:.0%} or more above it "
+                 f"(an away favourite's edge is no bar: those legs land 40% when close); "
                  f"{len(draws)} qualify this round, so the shape is {slip['title_he']} "
                  f"({slip['p_profit']:.0%} profit-weeks). Four qualifying draws play "
                  f"שיטה 2/4, three play as singles, fewer sit the week out. Measured "
                  f"on eight seasons: legs under 30% landed 24%; legs with a clear "
-                 f"favourite (gap 10+ points) landed 25% against 31% stated while "
-                 f"close games landed 36-38%; with both rules the 2/4 ran +37% at "
-                 f"closing prices, 79% of seasons up. Pure-favorite forms stay off "
+                 f"home favourite (gap 8+ points) landed 25% against 31% stated while "
+                 f"close games landed 34-40%; with both rules the 2/4 ran +39% at "
+                 f"closing prices, 78% of seasons up. Pure-favorite forms stay off "
                  f"this slip: at Winner's prices every one of them loses.")
     if banker:
         lines.append(
