@@ -7,6 +7,16 @@ _Always up to date. What's done, what's in flight, what's next. Spec: `projectIn
 **LIVE, FIVE LEAGUES, 2026-09-23.** predictorous.com serves teams, players
 and managers for ENG/ESP/ITA/GER/FRA. Commit `cb9c74a` pushed.
 
+## Form on top of the ticket: measured, adds nothing, not adopted (2026-11-30)
+
+**The question.** User: "also take FORM into consideration." With the ticket cut at the 30% floor and the home-only gap cap, does a form reading on the remaining legs pick better draws?
+
+**The test** (`scripts/experiment_form_filter.py`, 788 ticket legs, 292 weeks, four leagues; features built before each fixture from the Understat results on disk, names canonical): last-8 draws per side and summed, goals a game per side and tempo, season draw share, points a game and their difference, table-position gap, unbeaten/winless streaks. Three readings: landed-vs-stated by tercile; a logistic of landed on logit(stated) plus each feature, fit ≤2223 and scored after; twelve rules (skip by threshold, require a form condition, or re-rank with a form nudge) scored with the advisor's rule at season level, all eight seasons and the 2324..2526 holdout.
+
+**Result: nothing beats the ticket as it stands.** Today's rule: 34.5% landed, +38.7% at closing, median 1,405, 10th pct 781; holdout +48.3% closing / +56.2% Winner-like. Every form rule is worse or identical: requiring draws in the last eight (+28% / +13%), skipping high-tempo games (+12% / +20%), skipping long streaks (+18%, holdout −0.7%), re-ranking by recent draws, tempo or draw share (+19% to +27%). The terciles contradict the folk reading: legs where the home side had 0–2 draws in its last eight landed 36%, 4+ draws 33%; high-tempo legs landed 38%, mid 31%. The logistic coefficients on the standardised features are ±0.1 or less; the small log-loss moves for season-share features come from dropping early-season rows, not from the feature. Report in `data/reports/experiment_form_filter.md`.
+
+**Why.** The classifier's 38-match window already prices form; what reaches the top of the draw ranking has had its form read. A second reading on the same results is noise, and a threshold on noise removes good legs. Decision: no form filter; the form sheet and the results grid stay as what they are, a human's view, never a rule. `load_rows` now carries `date` for any experiment that reads form as of the day.
+
 ## The gap cap is home-only, and the results grid rides with every draw candidate (2026-11-30)
 
 **Home-only cap.** User: "my feel when away edges it more, that's a good draw as well." Measured on the same 902 legs split by side: a home favourite kills the draw as its gap grows (under 5 pts 34% landed, 5–8 29%, 8+ 25% against 31% stated); an away favourite does not (under 5 pts 40% landed against 33%, 8+ pts 44% on a thin 32 legs). Season grid, advisor's rule: home-only 0.08 beats both-sides 0.08 on every line: closing ROI +38.7% vs +36.6%, median 1,389 vs 1,342, 10th pct 795 vs 758, seasons up 78% vs 76%, four-draw weeks 130 vs 116. `DRAW_GAP_CAP` now applies only when `gap_side == "home"`; candidates carry `gap_side`; the why-not reads "home favourite N points above the draw"; advisor text and Picks copy updated.

@@ -76,6 +76,7 @@ def load_rows() -> list:
         d = dt.date.fromisoformat(r["date"])
         iso = d.isocalendar()
         rows.append({"season": r["season"], "league": r["league"], "week": f"{iso[0]}-{iso[1]:02d}",
+                     "date": r["date"],   # experiment_form_filter reads form as of the day
                      "home": r["home"], "away": r["away"], "y": YI[r["y"]], "p": p,
                      "o": {s: float(getattr(hit, ODDS[s])) for s in SIDES}})
     return rows
