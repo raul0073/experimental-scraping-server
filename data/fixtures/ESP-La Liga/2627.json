@@ -2,7 +2,7 @@
   "league": "ESP-La Liga",
   "season": "2627",
   "match_count": 380,
-  "played_count": 138,
+  "played_count": 142,
   "matches": [
     {
       "date": "2026-08-15",
@@ -182,7 +182,7 @@
       "home_goals": 1,
       "away_goals": 0,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "Juan Martínez",
       "game_id": "2026-08-23 Getafe-Racing Sant"
     },
@@ -533,7 +533,7 @@
       "home_goals": 1,
       "away_goals": 1,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "César Soto",
       "game_id": "2026-09-07 Getafe-Celta Vigo"
     },
@@ -624,7 +624,7 @@
       "home_goals": 1,
       "away_goals": 1,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "Ricardo de Burgos",
       "game_id": "2026-09-13 Getafe-Dep. A Coruña"
     },
@@ -871,7 +871,7 @@
       "home_goals": 1,
       "away_goals": 0,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "Javier Alberola",
       "game_id": "2026-09-20 Getafe-Málaga"
     },
@@ -1144,7 +1144,7 @@
       "home_goals": 1,
       "away_goals": 1,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "Jon Ander González",
       "game_id": "2026-10-19 Getafe-Rayo Vallecano"
     },
@@ -1391,7 +1391,7 @@
       "home_goals": 3,
       "away_goals": 1,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "Víctor García",
       "game_id": "2026-11-01 Getafe-Sevilla"
     },
@@ -1638,7 +1638,7 @@
       "home_goals": 0,
       "away_goals": 3,
       "played": true,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": "Jesús Gil",
       "game_id": "2026-11-22 Getafe-Atlético Madrid"
     },
@@ -1804,11 +1804,11 @@
       "week": 14,
       "home_team": "Espanyol",
       "away_team": "Getafe",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 0,
+      "away_goals": 0,
+      "played": true,
       "venue": "RCDE Stadium",
-      "referee": null,
+      "referee": "Juan Martínez",
       "game_id": "2026-11-30 Espanyol-Getafe"
     },
     {
@@ -1817,11 +1817,11 @@
       "week": 23,
       "home_team": "Barcelona",
       "away_team": "Atlético Madrid",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 2,
+      "away_goals": 1,
+      "played": true,
       "venue": "Spotify Camp Nou",
-      "referee": null,
+      "referee": "José Luis Munuera",
       "game_id": "2026-12-02 Barcelona-Atlético Madrid"
     },
     {
@@ -1830,11 +1830,11 @@
       "week": 23,
       "home_team": "Real Sociedad",
       "away_team": "Real Madrid",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 0,
+      "away_goals": 4,
+      "played": true,
       "venue": "Reale Arena",
-      "referee": null,
+      "referee": "Jose Maria Sánchez",
       "game_id": "2026-12-02 Real Sociedad-Real Madrid"
     },
     {
@@ -1843,11 +1843,11 @@
       "week": 15,
       "home_team": "Alavés",
       "away_team": "Espanyol",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
+      "home_goals": 2,
+      "away_goals": 2,
+      "played": true,
       "venue": "Estadio de Mendizorroza",
-      "referee": null,
+      "referee": "Alejandro Hernández",
       "game_id": "2026-12-04 Alavés-Espanyol"
     },
     {
@@ -1937,7 +1937,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2026-12-06 Getafe-Valencia"
     },
@@ -2111,8 +2111,60 @@
       "game_id": "2026-12-14 Espanyol-Celta Vigo"
     },
     {
+      "date": "2026-12-19",
+      "time": "21:00 (22:00)",
+      "week": 17,
+      "home_team": "Barcelona",
+      "away_team": "Real Sociedad",
+      "home_goals": null,
+      "away_goals": null,
+      "played": false,
+      "venue": "Spotify Camp Nou",
+      "referee": null,
+      "game_id": "2026-12-19 Barcelona-Real Sociedad"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:30 (19:30)",
+      "week": 17,
+      "home_team": "Osasuna",
+      "away_team": "Villarreal",
+      "home_goals": null,
+      "away_goals": null,
+      "played": false,
+      "venue": "Estadio El Sadar",
+      "referee": null,
+      "game_id": "2026-12-19 Osasuna-Villarreal"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "14:00 (15:00)",
+      "week": 17,
+      "home_team": "Sevilla",
+      "away_team": "Racing Sant",
+      "home_goals": null,
+      "away_goals": null,
+      "played": false,
+      "venue": "Estadio Ramón Sánchez Pizjuán",
+      "referee": null,
+      "game_id": "2026-12-19 Sevilla-Racing Sant"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "16:15 (17:15)",
+      "week": 17,
+      "home_team": "Valencia",
+      "away_team": "Espanyol",
+      "home_goals": null,
+      "away_goals": null,
+      "played": false,
+      "venue": "Estadio de Mestalla",
+      "referee": null,
+      "game_id": "2026-12-19 Valencia-Espanyol"
+    },
+    {
       "date": "2026-12-20",
-      "time": null,
+      "time": "18:30 (19:30)",
       "week": 17,
       "home_team": "Alavés",
       "away_team": "Elche",
@@ -2125,33 +2177,7 @@
     },
     {
       "date": "2026-12-20",
-      "time": null,
-      "week": 17,
-      "home_team": "Athletic Club",
-      "away_team": "Real Betis",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
-      "venue": "San Mamés",
-      "referee": null,
-      "game_id": "2026-12-20 Athletic Club-Real Betis"
-    },
-    {
-      "date": "2026-12-20",
-      "time": null,
-      "week": 17,
-      "home_team": "Barcelona",
-      "away_team": "Real Sociedad",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
-      "venue": "Spotify Camp Nou",
-      "referee": null,
-      "game_id": "2026-12-20 Barcelona-Real Sociedad"
-    },
-    {
-      "date": "2026-12-20",
-      "time": null,
+      "time": "16:15 (17:15)",
       "week": 17,
       "home_team": "Celta Vigo",
       "away_team": "Atlético Madrid",
@@ -2164,7 +2190,7 @@
     },
     {
       "date": "2026-12-20",
-      "time": null,
+      "time": "21:00 (22:00)",
       "week": 17,
       "home_team": "Dep. A Coruña",
       "away_team": "Real Madrid",
@@ -2177,33 +2203,20 @@
     },
     {
       "date": "2026-12-20",
-      "time": null,
+      "time": "18:30 (19:30)",
       "week": 17,
       "home_team": "Getafe",
       "away_team": "Levante",
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2026-12-20 Getafe-Levante"
     },
     {
       "date": "2026-12-20",
-      "time": null,
-      "week": 17,
-      "home_team": "Osasuna",
-      "away_team": "Villarreal",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
-      "venue": "Estadio El Sadar",
-      "referee": null,
-      "game_id": "2026-12-20 Osasuna-Villarreal"
-    },
-    {
-      "date": "2026-12-20",
-      "time": null,
+      "time": "14:00 (15:00)",
       "week": 17,
       "home_team": "Rayo Vallecano",
       "away_team": "Málaga",
@@ -2215,30 +2228,17 @@
       "game_id": "2026-12-20 Rayo Vallecano-Málaga"
     },
     {
-      "date": "2026-12-20",
-      "time": null,
+      "date": "2026-12-21",
+      "time": "21:00 (22:00)",
       "week": 17,
-      "home_team": "Sevilla",
-      "away_team": "Racing Sant",
+      "home_team": "Athletic Club",
+      "away_team": "Real Betis",
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Estadio Ramón Sánchez Pizjuán",
+      "venue": "San Mamés",
       "referee": null,
-      "game_id": "2026-12-20 Sevilla-Racing Sant"
-    },
-    {
-      "date": "2026-12-20",
-      "time": null,
-      "week": 17,
-      "home_team": "Valencia",
-      "away_team": "Espanyol",
-      "home_goals": null,
-      "away_goals": null,
-      "played": false,
-      "venue": "Estadio de Mestalla",
-      "referee": null,
-      "game_id": "2026-12-20 Valencia-Espanyol"
+      "game_id": "2026-12-21 Athletic Club-Real Betis"
     },
     {
       "date": "2027-01-03",
@@ -2548,7 +2548,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-01-17 Getafe-Athletic Club"
     },
@@ -2704,7 +2704,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-01-24 Getafe-Osasuna"
     },
@@ -2964,7 +2964,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-02-07 Getafe-Villarreal"
     },
@@ -3289,7 +3289,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-02-28 Getafe-Alavés"
     },
@@ -3575,7 +3575,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-03-14 Getafe-Real Sociedad"
     },
@@ -3835,7 +3835,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-04-04 Getafe-Espanyol"
     },
@@ -4108,7 +4108,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-04-18 Getafe-Real Madrid"
     },
@@ -4212,7 +4212,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-04-21 Getafe-Real Betis"
     },
@@ -4459,7 +4459,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-05-09 Getafe-Elche"
     },
@@ -4862,7 +4862,7 @@
       "home_goals": null,
       "away_goals": null,
       "played": false,
-      "venue": "Coliseum Alfonso Pérez",
+      "venue": "Estadio Coliseum",
       "referee": null,
       "game_id": "2027-05-30 Getafe-Barcelona"
     },

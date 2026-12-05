@@ -1,16 +1,16 @@
 # Versus the market
 
-generated 2026-11-30T10:11:35+00:00 · source football-data.co.uk · margin removal: **normalise**
+generated 2026-12-05T11:09:14+00:00 · source football-data.co.uk · margin removal: **normalise**
 
 Margin method on 11,309 joined historical rows: normalise 0.9655, Shin 0.9654. Shin changes market log loss by +0.0001 nats, inside the ±0.002 band where the simpler method is preferred
 
-Odds column used, live rows: pinnacle_closing 0, pinnacle 0, average_closing 592, average 0  
+Odds column used, live rows: pinnacle_closing 0, pinnacle 0, average_closing 607, average 0  
 Odds column used, historical rows: pinnacle_closing 10,608, pinnacle 4, average_closing 697, average 0  
-Odds column used, all rows: pinnacle_closing 10,608, pinnacle 4, average_closing 1,289, average 0  
+Odds column used, all rows: pinnacle_closing 10,608, pinnacle 4, average_closing 1,304, average 0  
 
 ## Live record
 
-Graded rows 594, joined 592 (99.7%).
+Graded rows 611, joined 607 (99.4%).
 
 Unjoined:
 
@@ -18,20 +18,22 @@ Unjoined:
 |---|---|---|---|---|
 | ESP-La Liga | 2026-09-16 | Levante | Athletic Club | False |
 | ESP-La Liga | 2026-10-10 | Rayo Vallecano | Athletic Club | False |
+| GER-Bundesliga | 2026-12-04 | Bayern Munich | Paderborn 07 | False |
+| FRA-Ligue 1 | 2026-12-04 | Toulouse | PSG | False |
 
 | split | n | model LL | market LL | gap | uniform LL | base-rate LL | Brier m / mkt | acc m / mkt |
 |---|---|---|---|---|---|---|---|---|
-| live | 446 | 0.9845 | 0.9471 | 0.0374 | 1.0986 | 1.0574 | 0.5847 / 0.5597 | 54.5% / 55.6% |
+| live | 461 | 0.9817 | 0.9430 | 0.0387 | 1.0986 | 1.0585 | 0.5827 / 0.5568 | 54.9% / 56.0% |
 | reconstructed | 146 | 0.9909 | 0.9783 | 0.0126 | 1.0986 | 1.0763 | 0.5897 / 0.5817 | 55.5% / 54.1% |
-| all | 592 | 0.9861 | 0.9548 | 0.0313 | 1.0986 | 1.0627 | 0.5859 / 0.5651 | 54.7% / 55.2% |
+| all | 607 | 0.9839 | 0.9515 | 0.0324 | 1.0986 | 1.0634 | 0.5844 / 0.5628 | 55.0% / 55.5% |
 
 ### By league (all joined graded rows)
 
 | league | n | model LL | market LL | gap |
 |---|---|---|---|---|
-| ENG-Premier League | 120 | 1.0291 | 1.0338 | -0.0047 |
-| ESP-La Liga | 137 | 0.9766 | 0.9250 | 0.0516 |
-| ITA-Serie A | 128 | 0.9228 | 0.8875 | 0.0353 |
+| ENG-Premier League | 130 | 1.0236 | 1.0245 | -0.0009 |
+| ESP-La Liga | 140 | 0.9716 | 0.9194 | 0.0522 |
+| ITA-Serie A | 130 | 0.9214 | 0.8832 | 0.0382 |
 | GER-Bundesliga | 99 | 1.0137 | 0.9898 | 0.0239 |
 | FRA-Ligue 1 | 108 | 0.9998 | 0.9524 | 0.0474 |
 
@@ -39,10 +41,10 @@ Unjoined:
 
 | max |model − market| | n | model LL | market LL | better |
 |---|---|---|---|---|
-| <0.05 | 192 | 0.9659 | 0.9570 | market |
-| 0.05–0.10 | 194 | 1.0640 | 1.0538 | market |
-| 0.10–0.15 | 132 | 0.9247 | 0.8689 | market |
-| ≥0.15 | 74 | 0.9434 | 0.8424 | market |
+| <0.05 | 199 | 0.9663 | 0.9572 | market |
+| 0.05–0.10 | 198 | 1.0597 | 1.0474 | market |
+| 0.10–0.15 | 135 | 0.9239 | 0.8669 | market |
+| ≥0.15 | 75 | 0.9384 | 0.8355 | market |
 
 Rows above 0.08 (graded only):
 
@@ -112,6 +114,7 @@ Rows above 0.08 (graded only):
 | ESP-La Liga | 2026-08-22 | Espanyol | Real Madrid | True | 0.212/0.268/0.520 | 0.128/0.193/0.678 | 0.158 | away | market |
 | ITA-Serie A | 2026-11-23 | Monza | Fiorentina | False | 0.362/0.311/0.328 | 0.262/0.252/0.486 | 0.158 | home | model |
 | FRA-Ligue 1 | 2026-10-30 | Le Havre | PSG | False | 0.186/0.232/0.581 | 0.107/0.154/0.739 | 0.157 | away | market |
+| ENG-Premier League | 2026-12-02 | Liverpool | Sunderland | False | 0.566/0.231/0.204 | 0.722/0.172/0.106 | 0.157 | home | market |
 | ESP-La Liga | 2026-11-07 | Osasuna | Athletic Club | False | 0.380/0.303/0.317 | 0.244/0.282/0.474 | 0.157 | draw | model |
 | ESP-La Liga | 2026-10-25 | Real Sociedad | Levante | False | 0.465/0.271/0.264 | 0.622/0.199/0.180 | 0.156 | home | market |
 | ESP-La Liga | 2026-10-10 | Real Madrid | Villarreal | False | 0.559/0.236/0.205 | 0.713/0.162/0.124 | 0.155 | home | market |
@@ -132,6 +135,7 @@ Rows above 0.08 (graded only):
 | ENG-Premier League | 2026-10-19 | Tottenham | Coventry City | False | 0.470/0.296/0.234 | 0.616/0.211/0.173 | 0.146 | home | market |
 | ENG-Premier League | 2026-08-21 | Arsenal | Coventry City | True | 0.645/0.222/0.133 | 0.791/0.141/0.068 | 0.146 | home | market |
 | ESP-La Liga | 2026-08-17 | Dep. A Coruña | Elche | True | 0.577/0.228/0.195 | 0.432/0.300/0.268 | 0.145 | draw | market |
+| ESP-La Liga | 2026-12-02 | Real Sociedad | Real Madrid | False | 0.243/0.222/0.535 | 0.148/0.173/0.679 | 0.144 | away | market |
 | FRA-Ligue 1 | 2026-08-22 | Le Mans | Brest | True | 0.519/0.244/0.236 | 0.376/0.283/0.341 | 0.143 | draw | market |
 | FRA-Ligue 1 | 2026-11-21 | Monaco | Auxerre | False | 0.544/0.245/0.210 | 0.686/0.192/0.121 | 0.142 | draw | model |
 | FRA-Ligue 1 | 2026-10-10 | Lorient | Paris FC | False | 0.361/0.327/0.312 | 0.256/0.291/0.453 | 0.141 | home | model |
@@ -193,6 +197,7 @@ Rows above 0.08 (graded only):
 | GER-Bundesliga | 2026-11-27 | Werder Bremen | Gladbach | False | 0.431/0.276/0.293 | 0.553/0.230/0.217 | 0.122 | draw | model |
 | ESP-La Liga | 2026-11-20 | Athletic Club | Espanyol | False | 0.549/0.263/0.188 | 0.670/0.199/0.131 | 0.122 | away | model |
 | ENG-Premier League | 2026-09-05 | Newcastle | Bournemouth | True | 0.325/0.333/0.342 | 0.446/0.260/0.294 | 0.121 | draw | model |
+| ITA-Serie A | 2026-11-30 | Lecce | Atalanta | False | 0.283/0.296/0.421 | 0.227/0.232/0.541 | 0.120 | away | market |
 | ENG-Premier League | 2026-09-20 | Bournemouth | Liverpool | False | 0.373/0.308/0.319 | 0.303/0.258/0.439 | 0.120 | away | market |
 | ESP-La Liga | 2026-11-22 | Getafe | Atlético Madrid | False | 0.248/0.259/0.494 | 0.148/0.239/0.614 | 0.120 | away | market |
 | FRA-Ligue 1 | 2026-09-19 | Paris FC | Strasbourg | False | 0.407/0.302/0.291 | 0.526/0.243/0.231 | 0.119 | home | market |
@@ -222,6 +227,7 @@ Rows above 0.08 (graded only):
 | ESP-La Liga | 2026-08-15 | Sevilla | Rayo Vallecano | True | 0.278/0.313/0.409 | 0.380/0.324/0.296 | 0.112 | home | market |
 | FRA-Ligue 1 | 2026-09-03 | Toulouse | Lille | True | 0.309/0.334/0.357 | 0.254/0.277/0.469 | 0.112 | away | market |
 | ITA-Serie A | 2026-09-06 | Juventus | Milan | True | 0.542/0.270/0.188 | 0.430/0.305/0.265 | 0.112 | draw | market |
+| ENG-Premier League | 2026-12-02 | Hull City | Nottingham | False | 0.281/0.312/0.407 | 0.219/0.264/0.518 | 0.110 | draw | model |
 | ITA-Serie A | 2026-11-07 | Cagliari | Frosinone | False | 0.375/0.288/0.337 | 0.306/0.247/0.447 | 0.110 | home | model |
 | ESP-La Liga | 2026-10-26 | Sevilla | Osasuna | False | 0.381/0.303/0.316 | 0.490/0.281/0.229 | 0.110 | home | market |
 | ESP-La Liga | 2026-08-15 | Alavés | Getafe | True | 0.516/0.289/0.195 | 0.407/0.342/0.252 | 0.109 | home | model |
@@ -263,7 +269,9 @@ Rows above 0.08 (graded only):
 | ENG-Premier League | 2026-11-21 | Aston Villa | Sunderland | False | 0.457/0.279/0.264 | 0.554/0.241/0.205 | 0.097 | draw | model |
 | GER-Bundesliga | 2026-10-24 | Augsburg | Union Berlin | False | 0.457/0.269/0.274 | 0.554/0.227/0.219 | 0.097 | draw | model |
 | ESP-La Liga | 2026-09-20 | Dep. A Coruña | Real Betis | False | 0.299/0.310/0.392 | 0.253/0.258/0.488 | 0.097 | draw | model |
+| ENG-Premier League | 2026-12-02 | Manchester City | Leeds United | False | 0.519/0.250/0.231 | 0.616/0.216/0.169 | 0.097 | home | market |
 | ESP-La Liga | 2026-09-20 | Valencia | Real Sociedad | False | 0.420/0.289/0.291 | 0.329/0.283/0.388 | 0.096 | away | market |
+| ITA-Serie A | 2026-11-30 | Cagliari | Milan | False | 0.260/0.285/0.455 | 0.199/0.250/0.551 | 0.096 | away | market |
 | FRA-Ligue 1 | 2026-11-01 | Marseille | Toulouse | False | 0.405/0.308/0.287 | 0.500/0.242/0.257 | 0.096 | home | market |
 | ITA-Serie A | 2026-11-08 | Fiorentina | Juventus | False | 0.202/0.273/0.526 | 0.293/0.277/0.430 | 0.095 | draw | market |
 | FRA-Ligue 1 | 2026-11-28 | Nice | Troyes | False | 0.454/0.286/0.260 | 0.549/0.244/0.207 | 0.095 | home | market |
@@ -297,6 +305,7 @@ Rows above 0.08 (graded only):
 | GER-Bundesliga | 2026-11-07 | Paderborn 07 | Frankfurt | False | 0.289/0.337/0.374 | 0.315/0.252/0.433 | 0.085 | draw | model |
 | ENG-Premier League | 2026-10-31 | Coventry City | Sunderland | False | 0.358/0.325/0.317 | 0.319/0.280/0.401 | 0.084 | home | model |
 | ENG-Premier League | 2026-10-24 | Coventry City | Fulham | False | 0.297/0.337/0.366 | 0.287/0.263/0.450 | 0.084 | away | market |
+| ENG-Premier League | 2026-12-02 | Chelsea | Crystal Palace | False | 0.494/0.246/0.260 | 0.578/0.220/0.203 | 0.083 | home | market |
 | ITA-Serie A | 2026-11-28 | Frosinone | Parma | False | 0.598/0.207/0.195 | 0.681/0.178/0.141 | 0.083 | home | market |
 | ESP-La Liga | 2026-08-29 | Levante | Real Betis | True | 0.324/0.345/0.331 | 0.304/0.282/0.415 | 0.083 | home | model |
 | ESP-La Liga | 2026-11-08 | Real Sociedad | Rayo Vallecano | False | 0.429/0.279/0.292 | 0.512/0.244/0.244 | 0.083 | home | market |
@@ -323,12 +332,12 @@ Rows above 0.08 (graded only):
 |---|---|---|---|
 | -0.30 | 5 | 0 | 2 |
 | -0.25 | 9 | 0 | 5 |
-| -0.20 | 19 | 0 | 31 |
-| -0.15 | 72 | 0 | 51 |
-| -0.10 | 93 | 3 | 90 |
-| -0.05 | 136 | 97 | 130 |
-| +0.00 | 119 | 328 | 161 |
-| +0.05 | 94 | 151 | 95 |
+| -0.20 | 20 | 0 | 31 |
+| -0.15 | 72 | 0 | 54 |
+| -0.10 | 96 | 3 | 91 |
+| -0.05 | 140 | 100 | 134 |
+| +0.00 | 122 | 338 | 164 |
+| +0.05 | 98 | 153 | 99 |
 | +0.10 | 36 | 13 | 18 |
 | +0.15 | 7 | 0 | 8 |
 | +0.20 | 2 | 0 | 1 |

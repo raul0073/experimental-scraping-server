@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T10:11:35+00:00",
- "as_of": "2026-11-30",
+ "generated": "2026-12-05T11:09:14+00:00",
+ "as_of": "2026-12-05",
  "source": "football-data.co.uk",
  "source_url": "https://www.football-data.co.uk/mmz4281/{season}/{code}.csv",
  "margin_method": "normalise",
@@ -14,7 +14,7 @@
   "live": {
    "pinnacle_closing": 0,
    "pinnacle": 0,
-   "average_closing": 592,
+   "average_closing": 607,
    "average": 0
   },
   "historical": {
@@ -26,15 +26,15 @@
   "all": {
    "pinnacle_closing": 10608,
    "pinnacle": 4,
-   "average_closing": 1289,
+   "average_closing": 1304,
    "average": 0
   }
  },
  "live": {
   "join": {
-   "graded": 594,
-   "joined": 592,
-   "rate": 0.9966,
+   "graded": 611,
+   "joined": 607,
+   "rate": 0.9935,
    "unjoined": [
     {
      "league": "ESP-La Liga",
@@ -49,33 +49,47 @@
      "home": "Rayo Vallecano",
      "away": "Athletic Club",
      "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-04",
+     "home": "Bayern Munich",
+     "away": "Paderborn 07",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-04",
+     "home": "Toulouse",
+     "away": "PSG",
+     "retro": false
     }
    ]
   },
   "splits": {
    "live": {
-    "n": 446,
+    "n": 461,
     "model": {
-     "log_loss": 0.9845,
-     "brier": 0.5847,
-     "accuracy": 0.5448
+     "log_loss": 0.9817,
+     "brier": 0.5827,
+     "accuracy": 0.5488
     },
     "market": {
-     "log_loss": 0.9471,
-     "brier": 0.5597,
-     "accuracy": 0.5561
+     "log_loss": 0.943,
+     "brier": 0.5568,
+     "accuracy": 0.5597
     },
     "uniform": {
      "log_loss": 1.0986,
      "brier": 0.6667,
-     "accuracy": 0.4574
+     "accuracy": 0.4577
     },
     "base_rate": {
-     "log_loss": 1.0574,
-     "brier": 0.6391,
-     "accuracy": 0.4574
+     "log_loss": 1.0585,
+     "brier": 0.6397,
+     "accuracy": 0.4577
     },
-    "gap": 0.0374
+    "gap": 0.0387
    },
    "reconstructed": {
     "n": 146,
@@ -102,72 +116,72 @@
     "gap": 0.0126
    },
    "all": {
-    "n": 592,
+    "n": 607,
     "model": {
-     "log_loss": 0.9861,
-     "brier": 0.5859,
-     "accuracy": 0.5473
+     "log_loss": 0.9839,
+     "brier": 0.5844,
+     "accuracy": 0.5502
     },
     "market": {
-     "log_loss": 0.9548,
-     "brier": 0.5651,
-     "accuracy": 0.5524
+     "log_loss": 0.9515,
+     "brier": 0.5628,
+     "accuracy": 0.5552
     },
     "uniform": {
      "log_loss": 1.0986,
      "brier": 0.6667,
-     "accuracy": 0.4476
+     "accuracy": 0.4481
     },
     "base_rate": {
-     "log_loss": 1.0627,
-     "brier": 0.6428,
-     "accuracy": 0.4476
+     "log_loss": 1.0634,
+     "brier": 0.6431,
+     "accuracy": 0.4481
     },
-    "gap": 0.0313
+    "gap": 0.0324
    }
   },
   "by_league": {
    "ENG-Premier League": {
-    "n": 120,
+    "n": 130,
     "model": {
-     "log_loss": 1.0291,
-     "brier": 0.619,
-     "accuracy": 0.4917
+     "log_loss": 1.0236,
+     "brier": 0.615,
+     "accuracy": 0.5
     },
     "market": {
-     "log_loss": 1.0338,
-     "brier": 0.6217,
-     "accuracy": 0.475
+     "log_loss": 1.0245,
+     "brier": 0.6152,
+     "accuracy": 0.4846
     },
-    "gap": -0.0047
+    "gap": -0.0009
    },
    "ESP-La Liga": {
-    "n": 137,
+    "n": 140,
     "model": {
-     "log_loss": 0.9766,
-     "brier": 0.579,
-     "accuracy": 0.5255
+     "log_loss": 0.9716,
+     "brier": 0.5755,
+     "accuracy": 0.5286
     },
     "market": {
-     "log_loss": 0.925,
-     "brier": 0.5442,
-     "accuracy": 0.5547
+     "log_loss": 0.9194,
+     "brier": 0.5403,
+     "accuracy": 0.5571
     },
-    "gap": 0.0516
+    "gap": 0.0522
    },
    "ITA-Serie A": {
-    "n": 128,
+    "n": 130,
     "model": {
-     "log_loss": 0.9228,
-     "brier": 0.539,
-     "accuracy": 0.6094
+     "log_loss": 0.9214,
+     "brier": 0.5381,
+     "accuracy": 0.6154
     },
     "market": {
-     "log_loss": 0.8875,
-     "brier": 0.5145,
-     "accuracy": 0.6328
+     "log_loss": 0.8832,
+     "brier": 0.5113,
+     "accuracy": 0.6385
     },
-    "gap": 0.0353
+    "gap": 0.0382
    },
    "GER-Bundesliga": {
     "n": 99,
@@ -203,30 +217,30 @@
    "buckets": [
     {
      "bucket": "<0.05",
-     "n": 192,
-     "model_log_loss": 0.9659,
-     "market_log_loss": 0.957,
+     "n": 199,
+     "model_log_loss": 0.9663,
+     "market_log_loss": 0.9572,
      "better": "market"
     },
     {
      "bucket": "0.05–0.10",
-     "n": 194,
-     "model_log_loss": 1.064,
-     "market_log_loss": 1.0538,
+     "n": 198,
+     "model_log_loss": 1.0597,
+     "market_log_loss": 1.0474,
      "better": "market"
     },
     {
      "bucket": "0.10–0.15",
-     "n": 132,
-     "model_log_loss": 0.9247,
-     "market_log_loss": 0.8689,
+     "n": 135,
+     "model_log_loss": 0.9239,
+     "market_log_loss": 0.8669,
      "better": "market"
     },
     {
      "bucket": "≥0.15",
-     "n": 74,
-     "model_log_loss": 0.9434,
-     "market_log_loss": 0.8424,
+     "n": 75,
+     "model_log_loss": 0.9384,
+     "market_log_loss": 0.8355,
      "better": "market"
     }
    ],
@@ -2216,6 +2230,37 @@
      "better": "market"
     },
     {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-02",
+     "home": "Liverpool",
+     "away": "Sunderland",
+     "retro": false,
+     "model": {
+      "home": 0.566,
+      "draw": 0.231,
+      "away": 0.204
+     },
+     "market": {
+      "home": 0.722,
+      "draw": 0.172,
+      "away": 0.106
+     },
+     "fair": {
+      "home": 1.77,
+      "draw": 4.33,
+      "away": 4.91
+     },
+     "odds": {
+      "home": 1.31,
+      "draw": 5.51,
+      "away": 8.93
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.157,
+     "result": "home",
+     "better": "market"
+    },
+    {
      "league": "ESP-La Liga",
      "kickoff": "2026-11-07",
      "home": "Osasuna",
@@ -2833,6 +2878,37 @@
      "odds_column": "average_closing",
      "max_diff": 0.145,
      "result": "draw",
+     "better": "market"
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-02",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "retro": false,
+     "model": {
+      "home": 0.243,
+      "draw": 0.222,
+      "away": 0.535
+     },
+     "market": {
+      "home": 0.148,
+      "draw": 0.173,
+      "away": 0.679
+     },
+     "fair": {
+      "home": 4.11,
+      "draw": 4.51,
+      "away": 1.87
+     },
+     "odds": {
+      "home": 6.33,
+      "draw": 5.43,
+      "away": 1.38
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.144,
+     "result": "away",
      "better": "market"
     },
     {
@@ -4727,6 +4803,37 @@
      "better": "model"
     },
     {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-11-30",
+     "home": "Lecce",
+     "away": "Atalanta",
+     "retro": false,
+     "model": {
+      "home": 0.283,
+      "draw": 0.296,
+      "away": 0.421
+     },
+     "market": {
+      "home": 0.227,
+      "draw": 0.232,
+      "away": 0.541
+     },
+     "fair": {
+      "home": 3.53,
+      "draw": 3.38,
+      "away": 2.38
+     },
+     "odds": {
+      "home": 4.15,
+      "draw": 4.06,
+      "away": 1.74
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.12,
+     "result": "away",
+     "better": "market"
+    },
+    {
      "league": "ENG-Premier League",
      "kickoff": "2026-09-20",
      "home": "Bournemouth",
@@ -5624,6 +5731,37 @@
      "max_diff": 0.112,
      "result": "draw",
      "better": "market"
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-02",
+     "home": "Hull City",
+     "away": "Nottingham",
+     "retro": false,
+     "model": {
+      "home": 0.281,
+      "draw": 0.312,
+      "away": 0.407
+     },
+     "market": {
+      "home": 0.219,
+      "draw": 0.264,
+      "away": 0.518
+     },
+     "fair": {
+      "home": 3.56,
+      "draw": 3.21,
+      "away": 2.46
+     },
+     "odds": {
+      "home": 4.31,
+      "draw": 3.57,
+      "away": 1.82
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.11,
+     "result": "draw",
+     "better": "model"
     },
     {
      "league": "ITA-Serie A",
@@ -6897,6 +7035,37 @@
      "better": "model"
     },
     {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-02",
+     "home": "Manchester City",
+     "away": "Leeds United",
+     "retro": false,
+     "model": {
+      "home": 0.519,
+      "draw": 0.25,
+      "away": 0.231
+     },
+     "market": {
+      "home": 0.616,
+      "draw": 0.216,
+      "away": 0.169
+     },
+     "fair": {
+      "home": 1.93,
+      "draw": 4.0,
+      "away": 4.32
+     },
+     "odds": {
+      "home": 1.53,
+      "draw": 4.37,
+      "away": 5.58
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.097,
+     "result": "home",
+     "better": "market"
+    },
+    {
      "league": "ESP-La Liga",
      "kickoff": "2026-09-20",
      "home": "Valencia",
@@ -6921,6 +7090,37 @@
       "home": 2.86,
       "draw": 3.33,
       "away": 2.43
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.096,
+     "result": "away",
+     "better": "market"
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-11-30",
+     "home": "Cagliari",
+     "away": "Milan",
+     "retro": false,
+     "model": {
+      "home": 0.26,
+      "draw": 0.285,
+      "away": 0.455
+     },
+     "market": {
+      "home": 0.199,
+      "draw": 0.25,
+      "away": 0.551
+     },
+     "fair": {
+      "home": 3.84,
+      "draw": 3.51,
+      "away": 2.2
+     },
+     "odds": {
+      "home": 4.74,
+      "draw": 3.76,
+      "away": 1.71
      },
      "odds_column": "average_closing",
      "max_diff": 0.096,
@@ -7951,6 +8151,37 @@
      "better": "market"
     },
     {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-02",
+     "home": "Chelsea",
+     "away": "Crystal Palace",
+     "retro": false,
+     "model": {
+      "home": 0.494,
+      "draw": 0.246,
+      "away": 0.26
+     },
+     "market": {
+      "home": 0.578,
+      "draw": 0.22,
+      "away": 0.203
+     },
+     "fair": {
+      "home": 2.02,
+      "draw": 4.07,
+      "away": 3.85
+     },
+     "odds": {
+      "home": 1.63,
+      "draw": 4.29,
+      "away": 4.65
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.083,
+     "result": "home",
+     "better": "market"
+    },
+    {
      "league": "ITA-Serie A",
      "kickoff": "2026-11-28",
      "home": "Frosinone",
@@ -8607,12 +8838,12 @@
    "home": [
     5,
     9,
-    19,
+    20,
     72,
-    93,
-    136,
-    119,
-    94,
+    96,
+    140,
+    122,
+    98,
     36,
     7,
     2,
@@ -8624,9 +8855,9 @@
     0,
     0,
     3,
-    97,
-    328,
-    151,
+    100,
+    338,
+    153,
     13,
     0,
     0,
@@ -8636,11 +8867,11 @@
     2,
     5,
     31,
-    51,
-    90,
-    130,
-    161,
-    95,
+    54,
+    91,
+    134,
+    164,
+    99,
     18,
     8,
     1,
