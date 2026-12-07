@@ -1,5 +1,7 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
 import { Crumbs } from "../components/Crumbs";
 import { Tabs, useTab } from "../components/Tabs";
 import { Monkey } from "./Monkey";
@@ -35,6 +37,24 @@ const LABELS: { [K in Tab]: string } = {
 
 export default function BettingPage() {
   const [tab, setTab] = useTab<Tab>("tab", TABS);
+
+  // A TAB REFETCHES WHEN THE WINDOW COMES BACK. Each tab fetches once when it
+  // mounts, and the daily run grades and books while the page sits open in
+  // another window; the record then showed last week until a reload
+  // (2026-12-07). Remounting the active tab on focus or visibility is the
+  // whole fix: the fetch is cheap and the state is the server's anyway.
+  const [epoch, setEpoch] = useState(0);
+  useEffect(() => {
+    const wake = () => {
+      if (document.visibilityState === "visible") setEpoch((n) => n + 1);
+    };
+    window.addEventListener("focus", wake);
+    document.addEventListener("visibilitychange", wake);
+    return () => {
+      window.removeEventListener("focus", wake);
+      document.removeEventListener("visibilitychange", wake);
+    };
+  }, []);
 
   return (
     <div>
@@ -76,9 +96,9 @@ export default function BettingPage() {
       </div>
 
       <div className="mt-6">
-        {tab === "picks" && <Picks />}
-        {tab === "record" && <Record />}
-        {tab === "monkey" && <Monkey />}
+        {tab === "picks" && <Picks key={epoch} />}
+        {tab === "record" && <Record key={epoch} />}
+        {tab === "monkey" && <Monkey key={epoch} />}
       </div>
     </div>
   );
