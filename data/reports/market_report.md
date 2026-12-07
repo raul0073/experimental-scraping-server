@@ -1,6 +1,6 @@
 # Versus the market
 
-generated 2026-12-05T11:09:14+00:00 · source football-data.co.uk · margin removal: **normalise**
+generated 2026-12-07T09:50:27+00:00 · source football-data.co.uk · margin removal: **normalise**
 
 Margin method on 11,309 joined historical rows: normalise 0.9655, Shin 0.9654. Shin changes market log loss by +0.0001 nats, inside the ±0.002 band where the simpler method is preferred
 
@@ -10,7 +10,7 @@ Odds column used, all rows: pinnacle_closing 10,608, pinnacle 4, average_closing
 
 ## Live record
 
-Graded rows 611, joined 607 (99.4%).
+Graded rows 652, joined 607 (93.1%).
 
 Unjoined:
 
@@ -19,7 +19,48 @@ Unjoined:
 | ESP-La Liga | 2026-09-16 | Levante | Athletic Club | False |
 | ESP-La Liga | 2026-10-10 | Rayo Vallecano | Athletic Club | False |
 | GER-Bundesliga | 2026-12-04 | Bayern Munich | Paderborn 07 | False |
+| GER-Bundesliga | 2026-12-05 | Augsburg | Köln | False |
+| GER-Bundesliga | 2026-12-05 | Frankfurt | Werder Bremen | False |
+| GER-Bundesliga | 2026-12-05 | Freiburg | Hoffenheim | False |
+| GER-Bundesliga | 2026-12-05 | Leverkusen | Gladbach | False |
+| GER-Bundesliga | 2026-12-05 | RB Leipzig | Mainz 05 | False |
+| GER-Bundesliga | 2026-12-05 | Union Berlin | Hamburger SV | False |
+| GER-Bundesliga | 2026-12-06 | Elversberg | Stuttgart | False |
+| GER-Bundesliga | 2026-12-06 | Schalke 04 | Dortmund | False |
 | FRA-Ligue 1 | 2026-12-04 | Toulouse | PSG | False |
+| FRA-Ligue 1 | 2026-12-05 | Lens | Le Havre | False |
+| FRA-Ligue 1 | 2026-12-05 | Lille | Auxerre | False |
+| FRA-Ligue 1 | 2026-12-05 | Monaco | Angers | False |
+| FRA-Ligue 1 | 2026-12-05 | Paris FC | Le Mans | False |
+| FRA-Ligue 1 | 2026-12-05 | Strasbourg | Lorient | False |
+| FRA-Ligue 1 | 2026-12-06 | Marseille | Nice | False |
+| FRA-Ligue 1 | 2026-12-06 | Rennes | Brest | False |
+| FRA-Ligue 1 | 2026-12-06 | Troyes | Lyon | False |
+| ITA-Serie A | 2026-12-05 | Frosinone | Inter | False |
+| ITA-Serie A | 2026-12-05 | Monza | Como | False |
+| ITA-Serie A | 2026-12-05 | Napoli | Lecce | False |
+| ITA-Serie A | 2026-12-06 | Genoa | Torino | False |
+| ITA-Serie A | 2026-12-06 | Juventus | Udinese | False |
+| ITA-Serie A | 2026-12-06 | Lazio | Atalanta | False |
+| ITA-Serie A | 2026-12-06 | Milan | Parma | False |
+| ESP-La Liga | 2026-12-05 | Barcelona | Celta Vigo | False |
+| ESP-La Liga | 2026-12-05 | Racing Sant | Dep. A Coruña | False |
+| ESP-La Liga | 2026-12-05 | Rayo Vallecano | Levante | False |
+| ESP-La Liga | 2026-12-05 | Villarreal | Real Sociedad | False |
+| ESP-La Liga | 2026-12-06 | Athletic Club | Real Madrid | False |
+| ESP-La Liga | 2026-12-06 | Atlético Madrid | Real Betis | False |
+| ESP-La Liga | 2026-12-06 | Getafe | Valencia | False |
+| ESP-La Liga | 2026-12-06 | Osasuna | Elche | False |
+| ENG-Premier League | 2026-12-05 | Aston Villa | Crystal Palace | False |
+| ENG-Premier League | 2026-12-05 | Bournemouth | Hull City | False |
+| ENG-Premier League | 2026-12-05 | Brentford | Manchester City | False |
+| ENG-Premier League | 2026-12-05 | Chelsea | Liverpool | False |
+| ENG-Premier League | 2026-12-05 | Leeds United | Ipswich Town | False |
+| ENG-Premier League | 2026-12-05 | Manchester Utd | Coventry City | False |
+| ENG-Premier League | 2026-12-05 | Nottingham | Brighton | False |
+| ENG-Premier League | 2026-12-06 | Everton | Fulham | False |
+| ENG-Premier League | 2026-12-06 | Newcastle | Sunderland | False |
+| ENG-Premier League | 2026-12-06 | Tottenham | Arsenal | False |
 
 | split | n | model LL | market LL | gap | uniform LL | base-rate LL | Brier m / mkt | acc m / mkt |
 |---|---|---|---|---|---|---|---|---|

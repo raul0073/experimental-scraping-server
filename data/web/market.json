@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T11:09:14+00:00",
- "as_of": "2026-12-05",
+ "generated": "2026-12-07T09:50:27+00:00",
+ "as_of": "2026-12-07",
  "source": "football-data.co.uk",
  "source_url": "https://www.football-data.co.uk/mmz4281/{season}/{code}.csv",
  "margin_method": "normalise",
@@ -32,9 +32,9 @@
  },
  "live": {
   "join": {
-   "graded": 611,
+   "graded": 652,
    "joined": 607,
-   "rate": 0.9935,
+   "rate": 0.931,
    "unjoined": [
     {
      "league": "ESP-La Liga",
@@ -58,10 +58,297 @@
      "retro": false
     },
     {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Augsburg",
+     "away": "Köln",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Frankfurt",
+     "away": "Werder Bremen",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Freiburg",
+     "away": "Hoffenheim",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Leverkusen",
+     "away": "Gladbach",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "RB Leipzig",
+     "away": "Mainz 05",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Union Berlin",
+     "away": "Hamburger SV",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-06",
+     "home": "Elversberg",
+     "away": "Stuttgart",
+     "retro": false
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-06",
+     "home": "Schalke 04",
+     "away": "Dortmund",
+     "retro": false
+    },
+    {
      "league": "FRA-Ligue 1",
      "kickoff": "2026-12-04",
      "home": "Toulouse",
      "away": "PSG",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Lens",
+     "away": "Le Havre",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Lille",
+     "away": "Auxerre",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Monaco",
+     "away": "Angers",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Paris FC",
+     "away": "Le Mans",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Strasbourg",
+     "away": "Lorient",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-06",
+     "home": "Marseille",
+     "away": "Nice",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-06",
+     "home": "Rennes",
+     "away": "Brest",
+     "retro": false
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-06",
+     "home": "Troyes",
+     "away": "Lyon",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-05",
+     "home": "Frosinone",
+     "away": "Inter",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-05",
+     "home": "Monza",
+     "away": "Como",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-05",
+     "home": "Napoli",
+     "away": "Lecce",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-06",
+     "home": "Genoa",
+     "away": "Torino",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-06",
+     "home": "Juventus",
+     "away": "Udinese",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-06",
+     "home": "Lazio",
+     "away": "Atalanta",
+     "retro": false
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-06",
+     "home": "Milan",
+     "away": "Parma",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-05",
+     "home": "Barcelona",
+     "away": "Celta Vigo",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-05",
+     "home": "Racing Sant",
+     "away": "Dep. A Coruña",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-05",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-05",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-06",
+     "home": "Athletic Club",
+     "away": "Real Madrid",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-06",
+     "home": "Atlético Madrid",
+     "away": "Real Betis",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-06",
+     "home": "Getafe",
+     "away": "Valencia",
+     "retro": false
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-06",
+     "home": "Osasuna",
+     "away": "Elche",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Bournemouth",
+     "away": "Hull City",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Brentford",
+     "away": "Manchester City",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Leeds United",
+     "away": "Ipswich Town",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Manchester Utd",
+     "away": "Coventry City",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Nottingham",
+     "away": "Brighton",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-06",
+     "home": "Everton",
+     "away": "Fulham",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-06",
+     "home": "Newcastle",
+     "away": "Sunderland",
+     "retro": false
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-06",
+     "home": "Tottenham",
+     "away": "Arsenal",
      "retro": false
     }
    ]

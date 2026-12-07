@@ -1,6 +1,6 @@
 {
   "ESP-La Liga": {
-    "fingerprint": "4702:2026-12-04",
+    "fingerprint": "4710:2026-12-06",
     "k": 0.06,
     "home_adv": 0.25,
     "decay": 1.0,
@@ -21,10 +21,10 @@
       "2425"
     ],
     "holdout": "2526",
-    "n_matches": 4702
+    "n_matches": 4710
   },
   "ENG-Premier League": {
-    "fingerprint": "4690:2026-12-03",
+    "fingerprint": "4700:2026-12-06",
     "k": 0.08,
     "home_adv": 0.2,
     "decay": 1.0,
@@ -45,10 +45,10 @@
       "2425"
     ],
     "holdout": "2526",
-    "n_matches": 4690
+    "n_matches": 4700
   },
   "ITA-Serie A": {
-    "fingerprint": "4691:2026-12-04",
+    "fingerprint": "4698:2026-12-06",
     "k": 0.1,
     "home_adv": 0.2,
     "decay": 1.0,
@@ -69,10 +69,10 @@
       "2425"
     ],
     "holdout": "2526",
-    "n_matches": 4691
+    "n_matches": 4698
   },
   "GER-Bundesliga": {
-    "fingerprint": "3772:2026-12-04",
+    "fingerprint": "3780:2026-12-06",
     "k": 0.08,
     "home_adv": 0.25,
     "decay": 1.0,
@@ -93,10 +93,10 @@
       "2425"
     ],
     "holdout": "2526",
-    "n_matches": 3772
+    "n_matches": 3780
   },
   "FRA-Ligue 1": {
-    "fingerprint": "4346:2026-12-04",
+    "fingerprint": "4354:2026-12-06",
     "k": 0.08,
     "home_adv": 0.25,
     "decay": 1.0,
@@ -117,6 +117,6 @@
       "2425"
     ],
     "holdout": "2526",
-    "n_matches": 4346
+    "n_matches": 4354
   }
 }
