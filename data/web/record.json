@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-07",
- "graded": 506,
- "hit_rate": 50.8,
- "said_avg": 48.3,
- "exact_score": 10.3,
+ "generated": "2026-12-17",
+ "graded": 537,
+ "hit_rate": 50.5,
+ "said_avg": 48.1,
+ "exact_score": 10.2,
  "by_league": {
   "ENG-Premier League": {
-   "n": 110,
-   "hit_rate": 41.8,
-   "logloss": 1.0546,
+   "n": 120,
+   "hit_rate": 41.7,
+   "logloss": 1.0544,
    "n_reconstructed": 30,
    "reconstructed_rounds": [
     1,
@@ -16,9 +16,9 @@
    ]
   },
   "ESP-La Liga": {
-   "n": 109,
-   "hit_rate": 56.0,
-   "logloss": 0.9662,
+   "n": 110,
+   "hit_rate": 56.4,
+   "logloss": 0.9626,
    "n_reconstructed": 41,
    "reconstructed_rounds": [
     1,
@@ -26,9 +26,9 @@
    ]
   },
   "FRA-Ligue 1": {
-   "n": 90,
-   "hit_rate": 50.0,
-   "logloss": 0.9631,
+   "n": 99,
+   "hit_rate": 49.5,
+   "logloss": 0.9714,
    "n_reconstructed": 27,
    "reconstructed_rounds": [
     1,
@@ -36,9 +36,9 @@
    ]
   },
   "GER-Bundesliga": {
-   "n": 90,
-   "hit_rate": 53.3,
-   "logloss": 1.0063,
+   "n": 99,
+   "hit_rate": 51.5,
+   "logloss": 1.0112,
    "n_reconstructed": 18,
    "reconstructed_rounds": [
     1,
@@ -46,9 +46,9 @@
    ]
   },
   "ITA-Serie A": {
-   "n": 107,
-   "hit_rate": 53.3,
-   "logloss": 0.9502,
+   "n": 109,
+   "hit_rate": 54.1,
+   "logloss": 0.9476,
    "n_reconstructed": 30,
    "reconstructed_rounds": [
     1,
@@ -59,27 +59,27 @@
  "calibration": [
   {
    "bucket": "30-40%",
-   "n": 148,
-   "said": 35.4,
-   "landed": 32.4
+   "n": 156,
+   "said": 35.5,
+   "landed": 32.1
   },
   {
    "bucket": "40-50%",
-   "n": 151,
-   "said": 44.9,
-   "landed": 47.0
+   "n": 164,
+   "said": 44.8,
+   "landed": 46.3
   },
   {
    "bucket": "50-60%",
-   "n": 116,
+   "n": 123,
    "said": 54.5,
-   "landed": 60.3
+   "landed": 61.0
   },
   {
    "bucket": "60-70%",
-   "n": 69,
-   "said": 64.4,
-   "landed": 71.0
+   "n": 72,
+   "said": 64.3,
+   "landed": 70.8
   },
   {
    "bucket": "70-80%",
@@ -91,52 +91,52 @@
  "levels": [
   {
    "outcome": "home",
-   "n": 506,
+   "n": 537,
    "said": 42.2,
-   "landed": 45.5,
-   "gap": -3.2,
+   "landed": 45.8,
+   "gap": -3.6,
    "se": 2.2
   },
   {
    "outcome": "draw",
-   "n": 506,
+   "n": 537,
    "said": 26.6,
-   "landed": 23.3,
-   "gap": 3.2,
-   "se": 1.9
+   "landed": 22.9,
+   "gap": 3.7,
+   "se": 1.8
   },
   {
    "outcome": "away",
-   "n": 506,
+   "n": 537,
    "said": 31.2,
-   "landed": 31.2,
+   "landed": 31.3,
    "gap": -0.0,
-   "se": 2.1
+   "se": 2.0
   }
  ],
  "scoring": {
   "model": {
-   "logloss": 0.9886,
-   "brier": 0.5873
+   "logloss": 0.9906,
+   "brier": 0.5888
   },
   "base_rate": {
-   "logloss": 1.0613,
-   "brier": 0.6415
+   "logloss": 1.0587,
+   "brier": 0.6398
   },
   "uniform": {
    "logloss": 1.0986,
    "brier": 0.6667
   },
   "base_rates": {
-   "home": 45.5,
-   "draw": 23.3,
-   "away": 31.2
+   "home": 45.8,
+   "draw": 22.9,
+   "away": 31.3
   }
  },
  "live_since": "2026-09-10",
  "goals": {
   "expected": 2.75,
-  "actual": 3.02
+  "actual": 3.05
  },
  "reconstructed": {
   "n": 146,
@@ -180,13 +180,13 @@
   ]
  },
  "all": {
-  "n": 652,
-  "hit_rate": 51.8,
+  "n": 683,
+  "hit_rate": 51.5,
   "said_avg": 48.0,
   "exact_score": 10.4,
   "scores": {
-   "logloss": 0.9891,
-   "brier": 0.5878
+   "logloss": 0.9907,
+   "brier": 0.589
   }
  }
 }

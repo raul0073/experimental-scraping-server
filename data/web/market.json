@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T09:50:27+00:00",
- "as_of": "2026-12-07",
+ "generated": "2026-12-17T11:52:38+00:00",
+ "as_of": "2026-12-17",
  "source": "football-data.co.uk",
  "source_url": "https://www.football-data.co.uk/mmz4281/{season}/{code}.csv",
  "margin_method": "normalise",
@@ -14,7 +14,7 @@
   "live": {
    "pinnacle_closing": 0,
    "pinnacle": 0,
-   "average_closing": 607,
+   "average_closing": 682,
    "average": 0
   },
   "historical": {
@@ -26,15 +26,15 @@
   "all": {
    "pinnacle_closing": 10608,
    "pinnacle": 4,
-   "average_closing": 1304,
+   "average_closing": 1379,
    "average": 0
   }
  },
  "live": {
   "join": {
-   "graded": 652,
-   "joined": 607,
-   "rate": 0.931,
+   "graded": 683,
+   "joined": 682,
+   "rate": 0.9985,
    "unjoined": [
     {
      "league": "ESP-La Liga",
@@ -42,341 +42,33 @@
      "home": "Levante",
      "away": "Athletic Club",
      "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-10-10",
-     "home": "Rayo Vallecano",
-     "away": "Athletic Club",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-04",
-     "home": "Bayern Munich",
-     "away": "Paderborn 07",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-05",
-     "home": "Augsburg",
-     "away": "Köln",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-05",
-     "home": "Frankfurt",
-     "away": "Werder Bremen",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-05",
-     "home": "Freiburg",
-     "away": "Hoffenheim",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-05",
-     "home": "Leverkusen",
-     "away": "Gladbach",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-05",
-     "home": "RB Leipzig",
-     "away": "Mainz 05",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-05",
-     "home": "Union Berlin",
-     "away": "Hamburger SV",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-06",
-     "home": "Elversberg",
-     "away": "Stuttgart",
-     "retro": false
-    },
-    {
-     "league": "GER-Bundesliga",
-     "kickoff": "2026-12-06",
-     "home": "Schalke 04",
-     "away": "Dortmund",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-04",
-     "home": "Toulouse",
-     "away": "PSG",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-05",
-     "home": "Lens",
-     "away": "Le Havre",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-05",
-     "home": "Lille",
-     "away": "Auxerre",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-05",
-     "home": "Monaco",
-     "away": "Angers",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-05",
-     "home": "Paris FC",
-     "away": "Le Mans",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-05",
-     "home": "Strasbourg",
-     "away": "Lorient",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-06",
-     "home": "Marseille",
-     "away": "Nice",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-06",
-     "home": "Rennes",
-     "away": "Brest",
-     "retro": false
-    },
-    {
-     "league": "FRA-Ligue 1",
-     "kickoff": "2026-12-06",
-     "home": "Troyes",
-     "away": "Lyon",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-05",
-     "home": "Frosinone",
-     "away": "Inter",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-05",
-     "home": "Monza",
-     "away": "Como",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-05",
-     "home": "Napoli",
-     "away": "Lecce",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-06",
-     "home": "Genoa",
-     "away": "Torino",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-06",
-     "home": "Juventus",
-     "away": "Udinese",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-06",
-     "home": "Lazio",
-     "away": "Atalanta",
-     "retro": false
-    },
-    {
-     "league": "ITA-Serie A",
-     "kickoff": "2026-12-06",
-     "home": "Milan",
-     "away": "Parma",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-05",
-     "home": "Barcelona",
-     "away": "Celta Vigo",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-05",
-     "home": "Racing Sant",
-     "away": "Dep. A Coruña",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-05",
-     "home": "Rayo Vallecano",
-     "away": "Levante",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-05",
-     "home": "Villarreal",
-     "away": "Real Sociedad",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-06",
-     "home": "Athletic Club",
-     "away": "Real Madrid",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-06",
-     "home": "Atlético Madrid",
-     "away": "Real Betis",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-06",
-     "home": "Getafe",
-     "away": "Valencia",
-     "retro": false
-    },
-    {
-     "league": "ESP-La Liga",
-     "kickoff": "2026-12-06",
-     "home": "Osasuna",
-     "away": "Elche",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Aston Villa",
-     "away": "Crystal Palace",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Bournemouth",
-     "away": "Hull City",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Brentford",
-     "away": "Manchester City",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Chelsea",
-     "away": "Liverpool",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Leeds United",
-     "away": "Ipswich Town",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Manchester Utd",
-     "away": "Coventry City",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-05",
-     "home": "Nottingham",
-     "away": "Brighton",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-06",
-     "home": "Everton",
-     "away": "Fulham",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-06",
-     "home": "Newcastle",
-     "away": "Sunderland",
-     "retro": false
-    },
-    {
-     "league": "ENG-Premier League",
-     "kickoff": "2026-12-06",
-     "home": "Tottenham",
-     "away": "Arsenal",
-     "retro": false
     }
    ]
   },
   "splits": {
    "live": {
-    "n": 461,
+    "n": 536,
     "model": {
-     "log_loss": 0.9817,
-     "brier": 0.5827,
-     "accuracy": 0.5488
+     "log_loss": 0.9907,
+     "brier": 0.5888,
+     "accuracy": 0.5336
     },
     "market": {
-     "log_loss": 0.943,
-     "brier": 0.5568,
-     "accuracy": 0.5597
+     "log_loss": 0.9597,
+     "brier": 0.5683,
+     "accuracy": 0.5392
     },
     "uniform": {
      "log_loss": 1.0986,
      "brier": 0.6667,
-     "accuracy": 0.4577
+     "accuracy": 0.4571
     },
     "base_rate": {
-     "log_loss": 1.0585,
-     "brier": 0.6397,
-     "accuracy": 0.4577
+     "log_loss": 1.0593,
+     "brier": 0.6402,
+     "accuracy": 0.4571
     },
-    "gap": 0.0387
+    "gap": 0.031
    },
    "reconstructed": {
     "n": 146,
@@ -403,100 +95,100 @@
     "gap": 0.0126
    },
    "all": {
-    "n": 607,
+    "n": 682,
     "model": {
-     "log_loss": 0.9839,
-     "brier": 0.5844,
-     "accuracy": 0.5502
+     "log_loss": 0.9907,
+     "brier": 0.589,
+     "accuracy": 0.5381
     },
     "market": {
-     "log_loss": 0.9515,
-     "brier": 0.5628,
-     "accuracy": 0.5552
+     "log_loss": 0.9637,
+     "brier": 0.5711,
+     "accuracy": 0.5396
     },
     "uniform": {
      "log_loss": 1.0986,
      "brier": 0.6667,
-     "accuracy": 0.4481
+     "accuracy": 0.4487
     },
     "base_rate": {
      "log_loss": 1.0634,
      "brier": 0.6431,
-     "accuracy": 0.4481
+     "accuracy": 0.4487
     },
-    "gap": 0.0324
+    "gap": 0.027
    }
   },
   "by_league": {
    "ENG-Premier League": {
-    "n": 130,
+    "n": 150,
     "model": {
-     "log_loss": 1.0236,
-     "brier": 0.615,
-     "accuracy": 0.5
+     "log_loss": 1.0366,
+     "brier": 0.6237,
+     "accuracy": 0.4733
     },
     "market": {
-     "log_loss": 1.0245,
-     "brier": 0.6152,
-     "accuracy": 0.4846
+     "log_loss": 1.0417,
+     "brier": 0.6264,
+     "accuracy": 0.4667
     },
-    "gap": -0.0009
+    "gap": -0.0051
    },
    "ESP-La Liga": {
-    "n": 140,
+    "n": 150,
     "model": {
-     "log_loss": 0.9716,
-     "brier": 0.5755,
-     "accuracy": 0.5286
+     "log_loss": 0.9651,
+     "brier": 0.5708,
+     "accuracy": 0.5333
     },
     "market": {
-     "log_loss": 0.9194,
-     "brier": 0.5403,
-     "accuracy": 0.5571
+     "log_loss": 0.9208,
+     "brier": 0.5413,
+     "accuracy": 0.5533
     },
-    "gap": 0.0522
+    "gap": 0.0443
    },
    "ITA-Serie A": {
-    "n": 130,
+    "n": 139,
     "model": {
-     "log_loss": 0.9214,
-     "brier": 0.5381,
-     "accuracy": 0.6154
+     "log_loss": 0.9356,
+     "brier": 0.5473,
+     "accuracy": 0.6043
     },
     "market": {
-     "log_loss": 0.8832,
-     "brier": 0.5113,
-     "accuracy": 0.6385
+     "log_loss": 0.9019,
+     "brier": 0.5237,
+     "accuracy": 0.6259
     },
-    "gap": 0.0382
+    "gap": 0.0337
    },
    "GER-Bundesliga": {
-    "n": 99,
+    "n": 117,
     "model": {
-     "log_loss": 1.0137,
-     "brier": 0.607,
-     "accuracy": 0.5354
+     "log_loss": 1.0088,
+     "brier": 0.6034,
+     "accuracy": 0.5214
     },
     "market": {
-     "log_loss": 0.9898,
-     "brier": 0.5918,
-     "accuracy": 0.5455
+     "log_loss": 0.9815,
+     "brier": 0.5859,
+     "accuracy": 0.5299
     },
-    "gap": 0.0239
+    "gap": 0.0273
    },
    "FRA-Ligue 1": {
-    "n": 108,
+    "n": 126,
     "model": {
-     "log_loss": 0.9998,
-     "brier": 0.5941,
-     "accuracy": 0.5741
+     "log_loss": 1.0106,
+     "brier": 0.6019,
+     "accuracy": 0.5635
     },
     "market": {
-     "log_loss": 0.9524,
-     "brier": 0.5643,
-     "accuracy": 0.5463
+     "log_loss": 0.9733,
+     "brier": 0.5795,
+     "accuracy": 0.5238
     },
-    "gap": 0.0474
+    "gap": 0.0373
    }
   },
   "disagreement": {
@@ -504,30 +196,30 @@
    "buckets": [
     {
      "bucket": "<0.05",
-     "n": 199,
-     "model_log_loss": 0.9663,
-     "market_log_loss": 0.9572,
+     "n": 234,
+     "model_log_loss": 0.9725,
+     "market_log_loss": 0.9622,
      "better": "market"
     },
     {
      "bucket": "0.05–0.10",
-     "n": 198,
-     "model_log_loss": 1.0597,
-     "market_log_loss": 1.0474,
+     "n": 226,
+     "model_log_loss": 1.0652,
+     "market_log_loss": 1.0584,
      "better": "market"
     },
     {
      "bucket": "0.10–0.15",
-     "n": 135,
-     "model_log_loss": 0.9239,
-     "market_log_loss": 0.8669,
+     "n": 145,
+     "model_log_loss": 0.9308,
+     "market_log_loss": 0.8844,
      "better": "market"
     },
     {
      "bucket": "≥0.15",
-     "n": 75,
-     "model_log_loss": 0.9384,
-     "market_log_loss": 0.8355,
+     "n": 77,
+     "model_log_loss": 0.9404,
+     "market_log_loss": 0.8392,
      "better": "market"
     }
    ],
@@ -874,6 +566,37 @@
      "better": "model"
     },
     {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-06",
+     "home": "Athletic Club",
+     "away": "Real Madrid",
+     "retro": false,
+     "model": {
+      "home": 0.33,
+      "draw": 0.281,
+      "away": 0.389
+     },
+     "market": {
+      "home": 0.178,
+      "draw": 0.206,
+      "away": 0.617
+     },
+     "fair": {
+      "home": 3.03,
+      "draw": 3.57,
+      "away": 2.57
+     },
+     "odds": {
+      "home": 5.28,
+      "draw": 4.56,
+      "away": 1.52
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.227,
+     "result": "draw",
+     "better": "model"
+    },
+    {
      "league": "ITA-Serie A",
      "kickoff": "2026-08-29",
      "home": "Fiorentina",
@@ -932,6 +655,37 @@
      },
      "odds_column": "average_closing",
      "max_diff": 0.226,
+     "result": "away",
+     "better": "market"
+    },
+    {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-04",
+     "home": "Toulouse",
+     "away": "PSG",
+     "retro": false,
+     "model": {
+      "home": 0.276,
+      "draw": 0.256,
+      "away": 0.469
+     },
+     "market": {
+      "home": 0.137,
+      "draw": 0.172,
+      "away": 0.692
+     },
+     "fair": {
+      "home": 3.62,
+      "draw": 3.91,
+      "away": 2.13
+     },
+     "odds": {
+      "home": 6.83,
+      "draw": 5.44,
+      "away": 1.35
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.223,
      "result": "away",
      "better": "market"
     },
@@ -2858,6 +2612,37 @@
      "better": "model"
     },
     {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-14",
+     "home": "Hull City",
+     "away": "Tottenham",
+     "retro": false,
+     "model": {
+      "home": 0.297,
+      "draw": 0.326,
+      "away": 0.378
+     },
+     "market": {
+      "home": 0.211,
+      "draw": 0.262,
+      "away": 0.527
+     },
+     "fair": {
+      "home": 3.37,
+      "draw": 3.07,
+      "away": 2.65
+     },
+     "odds": {
+      "home": 4.47,
+      "draw": 3.6,
+      "away": 1.79
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.149,
+     "result": "home",
+     "better": "model"
+    },
+    {
      "league": "ESP-La Liga",
      "kickoff": "2026-09-19",
      "home": "Athletic Club",
@@ -4098,6 +3883,37 @@
      "better": "model"
     },
     {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-12",
+     "home": "Köln",
+     "away": "RB Leipzig",
+     "retro": false,
+     "model": {
+      "home": 0.328,
+      "draw": 0.276,
+      "away": 0.397
+     },
+     "market": {
+      "home": 0.251,
+      "draw": 0.222,
+      "away": 0.527
+     },
+     "fair": {
+      "home": 3.05,
+      "draw": 3.63,
+      "away": 2.52
+     },
+     "odds": {
+      "home": 3.73,
+      "draw": 4.22,
+      "away": 1.78
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.13,
+     "result": "home",
+     "better": "model"
+    },
+    {
      "league": "ITA-Serie A",
      "kickoff": "2026-09-06",
      "home": "Parma",
@@ -4656,6 +4472,37 @@
      "better": "model"
     },
     {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-12",
+     "home": "Nice",
+     "away": "Lens",
+     "retro": false,
+     "model": {
+      "home": 0.266,
+      "draw": 0.281,
+      "away": 0.453
+     },
+     "market": {
+      "home": 0.391,
+      "draw": 0.265,
+      "away": 0.344
+     },
+     "fair": {
+      "home": 3.76,
+      "draw": 3.56,
+      "away": 2.21
+     },
+     "odds": {
+      "home": 2.4,
+      "draw": 3.54,
+      "away": 2.73
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.125,
+     "result": "away",
+     "better": "model"
+    },
+    {
      "league": "ENG-Premier League",
      "kickoff": "2026-10-25",
      "home": "Liverpool",
@@ -4902,6 +4749,37 @@
      "max_diff": 0.123,
      "result": "away",
      "better": "model"
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-12",
+     "home": "Fulham",
+     "away": "Brentford",
+     "retro": false,
+     "model": {
+      "home": 0.433,
+      "draw": 0.281,
+      "away": 0.286
+     },
+     "market": {
+      "home": 0.317,
+      "draw": 0.274,
+      "away": 0.409
+     },
+     "fair": {
+      "home": 2.31,
+      "draw": 3.56,
+      "away": 3.49
+     },
+     "odds": {
+      "home": 2.97,
+      "draw": 3.43,
+      "away": 2.3
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.123,
+     "result": "away",
+     "better": "market"
     },
     {
      "league": "ENG-Premier League",
@@ -5181,6 +5059,37 @@
      "max_diff": 0.12,
      "result": "away",
      "better": "market"
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Freiburg",
+     "away": "Hoffenheim",
+     "retro": false,
+     "model": {
+      "home": 0.393,
+      "draw": 0.256,
+      "away": 0.351
+     },
+     "market": {
+      "home": 0.513,
+      "draw": 0.239,
+      "away": 0.249
+     },
+     "fair": {
+      "home": 2.54,
+      "draw": 3.91,
+      "away": 2.85
+     },
+     "odds": {
+      "home": 1.83,
+      "draw": 3.93,
+      "away": 3.77
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.119,
+     "result": "draw",
+     "better": "model"
     },
     {
      "league": "FRA-Ligue 1",
@@ -5680,6 +5589,37 @@
     },
     {
      "league": "ENG-Premier League",
+     "kickoff": "2026-12-05",
+     "home": "Bournemouth",
+     "away": "Hull City",
+     "retro": false,
+     "model": {
+      "home": 0.587,
+      "draw": 0.242,
+      "away": 0.171
+     },
+     "market": {
+      "home": 0.701,
+      "draw": 0.189,
+      "away": 0.11
+     },
+     "fair": {
+      "home": 1.7,
+      "draw": 4.13,
+      "away": 5.86
+     },
+     "odds": {
+      "home": 1.34,
+      "draw": 4.97,
+      "away": 8.56
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.114,
+     "result": "away",
+     "better": "model"
+    },
+    {
+     "league": "ENG-Premier League",
      "kickoff": "2026-08-30",
      "home": "Chelsea",
      "away": "Brighton",
@@ -6020,6 +5960,37 @@
      "better": "market"
     },
     {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Monaco",
+     "away": "Angers",
+     "retro": false,
+     "model": {
+      "home": 0.665,
+      "draw": 0.195,
+      "away": 0.14
+     },
+     "market": {
+      "home": 0.776,
+      "draw": 0.147,
+      "away": 0.077
+     },
+     "fair": {
+      "home": 1.5,
+      "draw": 5.13,
+      "away": 7.12
+     },
+     "odds": {
+      "home": 1.21,
+      "draw": 6.39,
+      "away": 12.19
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.111,
+     "result": "home",
+     "better": "market"
+    },
+    {
      "league": "ENG-Premier League",
      "kickoff": "2026-12-02",
      "home": "Hull City",
@@ -6113,6 +6084,37 @@
      "better": "market"
     },
     {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-13",
+     "home": "Sunderland",
+     "away": "Nottingham",
+     "retro": false,
+     "model": {
+      "home": 0.334,
+      "draw": 0.327,
+      "away": 0.339
+     },
+     "market": {
+      "home": 0.249,
+      "draw": 0.303,
+      "away": 0.449
+     },
+     "fair": {
+      "home": 2.99,
+      "draw": 3.06,
+      "away": 2.95
+     },
+     "odds": {
+      "home": 3.79,
+      "draw": 3.11,
+      "away": 2.1
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.11,
+     "result": "draw",
+     "better": "model"
+    },
+    {
      "league": "ESP-La Liga",
      "kickoff": "2026-08-15",
      "home": "Alavés",
@@ -6168,6 +6170,37 @@
       "home": 2.07,
       "draw": 3.92,
       "away": 3.08
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.109,
+     "result": "home",
+     "better": "market"
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-12",
+     "home": "Dortmund",
+     "away": "Augsburg",
+     "retro": false,
+     "model": {
+      "home": 0.505,
+      "draw": 0.249,
+      "away": 0.246
+     },
+     "market": {
+      "home": 0.613,
+      "draw": 0.201,
+      "away": 0.186
+     },
+     "fair": {
+      "home": 1.98,
+      "draw": 4.01,
+      "away": 4.06
+     },
+     "odds": {
+      "home": 1.53,
+      "draw": 4.67,
+      "away": 5.05
      },
      "odds_column": "average_closing",
      "max_diff": 0.109,
@@ -6354,6 +6387,37 @@
       "home": 4.47,
       "draw": 4.5,
       "away": 1.62
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.108,
+     "result": "home",
+     "better": "model"
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-05",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "retro": false,
+     "model": {
+      "home": 0.591,
+      "draw": 0.217,
+      "away": 0.192
+     },
+     "market": {
+      "home": 0.483,
+      "draw": 0.238,
+      "away": 0.279
+     },
+     "fair": {
+      "home": 1.69,
+      "draw": 4.61,
+      "away": 5.2
+     },
+     "odds": {
+      "home": 1.95,
+      "draw": 3.95,
+      "away": 3.38
      },
      "odds_column": "average_closing",
      "max_diff": 0.108,
@@ -7105,6 +7169,37 @@
      "better": "market"
     },
     {
+     "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-05",
+     "home": "Paris FC",
+     "away": "Le Mans",
+     "retro": false,
+     "model": {
+      "home": 0.561,
+      "draw": 0.24,
+      "away": 0.199
+     },
+     "market": {
+      "home": 0.66,
+      "draw": 0.199,
+      "away": 0.141
+     },
+     "fair": {
+      "home": 1.78,
+      "draw": 4.16,
+      "away": 5.03
+     },
+     "odds": {
+      "home": 1.42,
+      "draw": 4.72,
+      "away": 6.66
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.1,
+     "result": "draw",
+     "better": "model"
+    },
+    {
      "league": "GER-Bundesliga",
      "kickoff": "2026-10-17",
      "home": "Werder Bremen",
@@ -7539,6 +7634,37 @@
      "better": "model"
     },
     {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-05",
+     "home": "Monza",
+     "away": "Como",
+     "retro": false,
+     "model": {
+      "home": 0.221,
+      "draw": 0.219,
+      "away": 0.56
+     },
+     "market": {
+      "home": 0.144,
+      "draw": 0.201,
+      "away": 0.654
+     },
+     "fair": {
+      "home": 4.53,
+      "draw": 4.56,
+      "away": 1.79
+     },
+     "odds": {
+      "home": 6.53,
+      "draw": 4.68,
+      "away": 1.44
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.094,
+     "result": "home",
+     "better": "model"
+    },
+    {
      "league": "GER-Bundesliga",
      "kickoff": "2026-09-19",
      "home": "Hamburger SV",
@@ -7694,6 +7820,37 @@
      "better": "model"
     },
     {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-06",
+     "home": "Newcastle",
+     "away": "Sunderland",
+     "retro": false,
+     "model": {
+      "home": 0.455,
+      "draw": 0.268,
+      "away": 0.277
+     },
+     "market": {
+      "home": 0.548,
+      "draw": 0.259,
+      "away": 0.193
+     },
+     "fair": {
+      "home": 2.2,
+      "draw": 3.74,
+      "away": 3.61
+     },
+     "odds": {
+      "home": 1.72,
+      "draw": 3.64,
+      "away": 4.87
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.092,
+     "result": "away",
+     "better": "model"
+    },
+    {
      "league": "ESP-La Liga",
      "kickoff": "2026-11-06",
      "home": "Sevilla",
@@ -7814,6 +7971,37 @@
      },
      "odds_column": "average_closing",
      "max_diff": 0.092,
+     "result": "home",
+     "better": "market"
+    },
+    {
+     "league": "ESP-La Liga",
+     "kickoff": "2026-12-07",
+     "home": "Sevilla",
+     "away": "Málaga",
+     "retro": false,
+     "model": {
+      "home": 0.566,
+      "draw": 0.234,
+      "away": 0.199
+     },
+     "market": {
+      "home": 0.657,
+      "draw": 0.201,
+      "away": 0.142
+     },
+     "fair": {
+      "home": 1.77,
+      "draw": 4.27,
+      "away": 5.02
+     },
+     "odds": {
+      "home": 1.43,
+      "draw": 4.68,
+      "away": 6.64
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.091,
      "result": "home",
      "better": "market"
     },
@@ -8095,6 +8283,37 @@
      "max_diff": 0.089,
      "result": "away",
      "better": "model"
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-05",
+     "home": "Augsburg",
+     "away": "Köln",
+     "retro": false,
+     "model": {
+      "home": 0.393,
+      "draw": 0.308,
+      "away": 0.299
+     },
+     "market": {
+      "home": 0.481,
+      "draw": 0.241,
+      "away": 0.278
+     },
+     "fair": {
+      "home": 2.55,
+      "draw": 3.25,
+      "away": 3.34
+     },
+     "odds": {
+      "home": 1.95,
+      "draw": 3.9,
+      "away": 3.37
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.088,
+     "result": "home",
+     "better": "market"
     },
     {
      "league": "GER-Bundesliga",
@@ -8405,6 +8624,37 @@
      "max_diff": 0.084,
      "result": "home",
      "better": "model"
+    },
+    {
+     "league": "ENG-Premier League",
+     "kickoff": "2026-12-13",
+     "home": "Coventry City",
+     "away": "Aston Villa",
+     "retro": false,
+     "model": {
+      "home": 0.29,
+      "draw": 0.31,
+      "away": 0.4
+     },
+     "market": {
+      "home": 0.253,
+      "draw": 0.263,
+      "away": 0.484
+     },
+     "fair": {
+      "home": 3.44,
+      "draw": 3.23,
+      "away": 2.5
+     },
+     "odds": {
+      "home": 3.73,
+      "draw": 3.58,
+      "away": 1.95
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.084,
+     "result": "away",
+     "better": "market"
     },
     {
      "league": "ENG-Premier League",
@@ -8842,6 +9092,37 @@
     },
     {
      "league": "FRA-Ligue 1",
+     "kickoff": "2026-12-06",
+     "home": "Marseille",
+     "away": "Nice",
+     "retro": false,
+     "model": {
+      "home": 0.536,
+      "draw": 0.238,
+      "away": 0.226
+     },
+     "market": {
+      "home": 0.454,
+      "draw": 0.263,
+      "away": 0.283
+     },
+     "fair": {
+      "home": 1.86,
+      "draw": 4.2,
+      "away": 4.43
+     },
+     "odds": {
+      "home": 2.06,
+      "draw": 3.56,
+      "away": 3.31
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.082,
+     "result": "home",
+     "better": "model"
+    },
+    {
+     "league": "FRA-Ligue 1",
      "kickoff": "2026-09-19",
      "home": "Lyon",
      "away": "Rennes",
@@ -8870,6 +9151,37 @@
      "max_diff": 0.081,
      "result": "home",
      "better": "model"
+    },
+    {
+     "league": "ITA-Serie A",
+     "kickoff": "2026-12-07",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "retro": false,
+     "model": {
+      "home": 0.476,
+      "draw": 0.28,
+      "away": 0.244
+     },
+     "market": {
+      "home": 0.557,
+      "draw": 0.252,
+      "away": 0.192
+     },
+     "fair": {
+      "home": 2.1,
+      "draw": 3.57,
+      "away": 4.09
+     },
+     "odds": {
+      "home": 1.69,
+      "draw": 3.74,
+      "away": 4.91
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.081,
+     "result": "home",
+     "better": "market"
     },
     {
      "league": "GER-Bundesliga",
@@ -8994,6 +9306,37 @@
      "max_diff": 0.08,
      "result": "away",
      "better": "model"
+    },
+    {
+     "league": "GER-Bundesliga",
+     "kickoff": "2026-12-13",
+     "home": "Mainz 05",
+     "away": "Freiburg",
+     "retro": false,
+     "model": {
+      "home": 0.456,
+      "draw": 0.267,
+      "away": 0.277
+     },
+     "market": {
+      "home": 0.375,
+      "draw": 0.286,
+      "away": 0.339
+     },
+     "fair": {
+      "home": 2.19,
+      "draw": 3.74,
+      "away": 3.61
+     },
+     "odds": {
+      "home": 2.5,
+      "draw": 3.28,
+      "away": 2.77
+     },
+     "odds_column": "average_closing",
+     "max_diff": 0.08,
+     "result": "away",
+     "better": "market"
     },
     {
      "league": "ENG-Premier League",
@@ -9126,13 +9469,13 @@
     5,
     9,
     20,
-    72,
-    96,
-    140,
-    122,
-    98,
-    36,
-    7,
+    77,
+    110,
+    160,
+    145,
+    107,
+    39,
+    8,
     2,
     0
    ],
@@ -9142,9 +9485,9 @@
     0,
     0,
     3,
-    100,
-    338,
-    153,
+    118,
+    389,
+    159,
     13,
     0,
     0,
@@ -9152,14 +9495,14 @@
    ],
    "away": [
     2,
-    5,
+    7,
     31,
-    54,
-    91,
-    134,
-    164,
-    99,
-    18,
+    58,
+    106,
+    154,
+    186,
+    109,
+    20,
     8,
     1,
     0
